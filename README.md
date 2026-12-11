@@ -1,4 +1,4 @@
-# vt
+# VT Digital Library to DPLA XML Export
 
 Virginia Tech repo of QDC metadata for DPLAVA.
 
