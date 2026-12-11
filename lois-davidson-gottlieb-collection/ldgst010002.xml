@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst010002</dcterms:identifier>
+    <dcterms:title>Lynn residence, Ketchum, Idaho, 1980. Site plan, sections, perspectives, floor plans, foundation plan, framing plan, schedules, and elevations (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings and presentation drawings expressed as a site plan, sections, perspectives, floor plans, foundation plan, roof framing plan, schedules, and elevations for the Lynn residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1980</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:type>Perspective views (images)</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:spatial>Ketchum, Idaho</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms1997-003, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Lynn Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/k512sv4w</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder3/tiles/ldgst010002-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

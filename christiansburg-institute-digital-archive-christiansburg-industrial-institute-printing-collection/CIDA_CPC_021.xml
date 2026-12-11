@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_CPC_021</dcterms:identifier>
+    <dcterms:title>Christiansburg Institute Folder with Contents</dcterms:title>
+    <dcterms:description>A Colad Plasticoat folder with Christiansburg Institute branding with contents. Contents include: Christiansburg Institute senior class graduating class of 1962 photo, photo of CI&apos;s campus.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Christiansburg Industrial Institute</dcterms:contributor>
+    <dcterms:contributor>Colad</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>1960/1969</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>artifacts</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Christiansburg Institute Printing Collection</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/b477c93e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_CPC/tiles/CIDA_CPC_021-1/full/191,/0/default.jpg</edm:preview>
+    <dcterms:creator>Colad</dcterms:creator>
+</mdRecord>

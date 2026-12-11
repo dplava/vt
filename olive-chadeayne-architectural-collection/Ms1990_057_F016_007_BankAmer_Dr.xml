@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F016_007_BankAmer_Dr</dcterms:identifier>
+    <dcterms:title>Remodeling of shops for the Trust Department of Bank of America, San Diego, California, August 15, 1940. Elevations and details (Ms1990-057)</dcterms:title>
+    <dcterms:description>Revised plans for the remodeling of shops at the S.W. corner of 6th Avenue and B Street for the Trust Department of Bank of America. Includes elevation views of 6th Avenue and B Street, details, and sections; sheet 4 of 5. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>San Diego, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>25.5 in. x 36 in.</dcterms:format>
+    <dcterms:format>64.77 cm x 91.44  cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 16</dcterms:isPartOf>
+    <dcterms:isPartOf>Remodeling of Shops for Trust Department, Bank of America</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/2x45q63n</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder16/tiles/Ms1990_057_F016_007_BankAmer_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

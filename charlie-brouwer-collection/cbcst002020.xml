@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>cbcst002020</dcterms:identifier>
+    <dcterms:title>There must be some way out of here</dcterms:title>
+    <dcterms:description>A drawing from the &quot;Now I Lay Me...&quot; series featuring mixed medium on paper. This piece depicts an old water tower near the Whitespace Gallery in Atlanta, GA. The text is inspired by the 1967 song lyrics from &quot;All Along the Watchtower&quot; by Bob Dylan.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Art</dcterms:subject>
+    <dcterms:subject>Art exhibitions</dcterms:subject>
+    <dcterms:date>2012</dcterms:date>
+    <dcterms:type>Image</dcterms:type>
+    <dcterms:spatial>Floyd, Virginia, United States</dcterms:spatial>
+    <dcterms:spatial>Atlanta, Georgia, United States</dcterms:spatial>
+    <dcterms:medium>mixed media</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Charlie Brouwer Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Now I Lay Me...</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/96b4f196</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/cbcst002/tiles/cbcst002020-1/full/192,/0/default.jpg</edm:preview>
+    <dcterms:creator>Brouwer, Charlie, 1946 -</dcterms:creator>
+</mdRecord>

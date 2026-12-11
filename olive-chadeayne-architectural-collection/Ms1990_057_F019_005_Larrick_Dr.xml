@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F019_005_Larrick_Dr</dcterms:identifier>
+    <dcterms:title>Larrick Residence, Solana Beach, California, September 21, 1946. Plans and details (Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings for a residence and garage for Mr. and Mrs. H. G. Larrick, Jr. in Solana Beach, California. This drawing includes the main floor plan, the foundation and lower floor plan, a plot and roof plan, and foundation and structural details; sheet 1 of 2.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Solana Beach, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24.5 in. x 36 in.</dcterms:format>
+    <dcterms:format>62.23 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 19</dcterms:isPartOf>
+    <dcterms:isPartOf>Larrick Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0p60m20n</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder19/tiles/Ms1990_057_F019_005_Larrick_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

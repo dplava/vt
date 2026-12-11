@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_020_Stepp_006</dcterms:identifier>
+    <dcterms:title>May 7, 1863. Letter to wife and children from Silas Stepp</dcterms:title>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>United States--History--Civil War, 1861-1870</dcterms:subject>
+    <dcterms:date>May 7, 1864</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>photocopy</dcterms:medium>
+    <dcterms:format>Letter</dcterms:format>
+    <dcterms:isPartOf>Silas H. Stepp Letters</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/n093w49j</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/ms1992_020_stepp/tiles/Ms1992_020_Stepp_006-1/full/196,/0/default.jpg</edm:preview>
+    <dcterms:creator>Stepp, Silas H.</dcterms:creator>
+</mdRecord>

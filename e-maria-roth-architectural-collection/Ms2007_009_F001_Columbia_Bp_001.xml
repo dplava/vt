@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F001_Columbia_Bp_001</dcterms:identifier>
+    <dcterms:title>Compressed air storage cylinder, New York, New York, May 14, 1953. Blueprint (Ms2007-009)</dcterms:title>
+    <dcterms:description>Detail of a compressed air cylinder drawn by Roth for the Columbia University School of Engineering; drawing D195. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>New York, New York</dcterms:spatial>
+    <dcterms:medium>Blueprints</dcterms:medium>
+    <dcterms:format>17 in. x 21.5 in.</dcterms:format>
+    <dcterms:format>43 cm x 54.61 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 1</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/mq57kg4j</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder1/tiles/Ms2007_009_F001_Columbia_Bp_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

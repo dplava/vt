@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_005_B001_F001_001_Letters_Ms</dcterms:identifier>
+    <dcterms:title>Professional correspondence, 1950-1952, 1956. Letters (Ms1988-005)</dcterms:title>
+    <dcterms:description>Letters written to Zimbler by representatives from various organizations regarding speaking engagements and presentations.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1950-1956</dcterms:date>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Liane Zimbler Architectural Collection, 1912-1982, 1993-1994 (Ms1988-005)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5b1c900c</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_005_Zimbler/Ms1998_005_Box1/Ms1998_005_Box1_Folder1/tiles/Ms1988_005_B001_F001_001_Letters_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Zimbler, Liane</dcterms:creator>
+</mdRecord>

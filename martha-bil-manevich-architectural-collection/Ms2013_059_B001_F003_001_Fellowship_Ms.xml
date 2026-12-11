@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_059_B001_F003_001_Fellowship_Ms</dcterms:identifier>
+    <dcterms:title>FAIA (American Institute of Architects College of Fellows) Fellowship nomination, 1995. Document (Ms2013-059)</dcterms:title>
+    <dcterms:description>Nomination paperwork for the American Institute of Architects College of Fellows. The paperwork includes references, project descriptions, background information on Manevich&apos;s career, and documentation of completed projects, including the Boston University Medical Center/University Hospital Ambulatory Building, Rutland Medical Center, Hebrew Rehabilitation Center for the Aged, Framingham Union Hospital Cancer Treatment Center, Framingham Union Hospital Modernization and Expansion, and the Hanscom Medical Dental Clinic.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1995</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:isPartOf>Martha Bil Manevich Architectural Collection, 1963-2012 (Bulk 1963-1965) (Ms2013-059)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/763439ec</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_059_Manevich/Ms2013_059_Box1/tiles/Ms2013_059_B001_F003_001_Fellowship_Ms-1/full/196,/0/default.jpg</edm:preview>
+    <dcterms:creator>Manevich, Martha Bil</dcterms:creator>
+</mdRecord>

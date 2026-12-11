@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B008_018_Klimm_Dr</dcterms:identifier>
+    <dcterms:title>Sketches, Klimm apartments rehabilitation, April 21, 1986 - May 22, 1987 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Twenty-six sketches: existing and remodeled floor plans, exterior/door detail drawings, roof plans, elevations and typical details; size varies(Job ID: KLM86)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1986-1987</dcterms:date>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-090, Box 8</dcterms:isPartOf>
+    <dcterms:isPartOf>Klimm Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/424d100b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B008_018_Klimm_Dr-1/full/156,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

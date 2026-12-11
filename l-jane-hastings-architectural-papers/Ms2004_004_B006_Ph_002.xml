@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_B006_Ph_002</dcterms:identifier>
+    <dcterms:title>Architectural project documentation, n.d. Slides (Ms2004-004)</dcterms:title>
+    <dcterms:description>Slides documenting a variety of Hastings&apos; design and building projects; projects correspond to related documents in project files. Projects pictured include the Johnston, Jones, Karrow, Kinkade, Kline, Lackman, Landau, Legge, Leistikow, McKinley, Merritt, Pande, Pasette, Quam, Reed, Rice, Salisbury, Schroeder, Thompson, Veldee, and Youell projects.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>n.d.</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Slides (photographs)</dcterms:medium>
+    <dcterms:format>35 mm</dcterms:format>
+    <dcterms:isPartOf>L. Jane Hastings Architectural Papers, 1951-1998 (Ms2004-004)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/b8080a6b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_B006_Ph_002-1/full/247,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

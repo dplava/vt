@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F006_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>&quot;Flood Plain Management: A Search for a Unified Policy,&quot; December 1972 (Ms1992-028)</dcterms:title>
+    <dcterms:description>Melita Rodeck&apos;s thesis, which was submitted to the Engineering and Architecture school at The Catholic University of America in partial fulfillment of her Master of Urban and Regional Planning degree.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 6</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/kj55sq23</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder6/tiles/Ms1992_028_B001_F006_001_Pro_Ms-1/full/191,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

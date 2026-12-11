@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F012_RoadStudy_Dr_003</dcterms:identifier>
+    <dcterms:title>Road design study, February 27, 1975. Sections (Ms2007-009)</dcterms:title>
+    <dcterms:description>Section drawings of road, bridge, and buttress details, completed during a Landscape Materials and Structures class at Cook College, Rutgers University.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>New Jersey</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>26 in. x 36 in.</dcterms:format>
+    <dcterms:format>66.04 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 12</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/v956h212</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder12/tiles/Ms2007_009_F012_RoadStudy_Dr_003-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

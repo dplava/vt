@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F021_030_Schiebel_Dr</dcterms:identifier>
+    <dcterms:title>Schiebel Residence, Pacific Palisades, California, May 22, 1956. Plan and elevations (Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings for the remodeling of portion of residence of Mr. and Mrs. C. W. Schiebel in Pacific Palisades, California. This drawing contains a plan showing new work and elevations of the dressing room and bedroom no.1.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Los Angeles, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>23.5 in. x 37 in.</dcterms:format>
+    <dcterms:format>59.69 cm x 93.98 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 21</dcterms:isPartOf>
+    <dcterms:isPartOf>Schiebel Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0z480f0r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder21/tiles/Ms1990_057_F021_030_Schiebel_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

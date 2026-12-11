@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F026_010_Auditorium_Bp</dcterms:identifier>
+    <dcterms:title>San Marcos Elementary Auditorium, San Marcos, California, January 26, 1940. Foundation plan(Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings for an auditorium for San Marcos Elementary School District in San Diego County, California. This drawing contains a foundation plan, detail drawings, and general notes; sheet 5 of 8.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:spatial>San Marcos, California</dcterms:spatial>
+    <dcterms:medium>Blueprints</dcterms:medium>
+    <dcterms:format>23 in. x 36 in.</dcterms:format>
+    <dcterms:format>58.42 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 26</dcterms:isPartOf>
+    <dcterms:isPartOf>San Marcos Elementary Auditorium</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5n39hs0n</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder26/tiles/Ms1990_057_F026_010_Auditorium_Bp-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

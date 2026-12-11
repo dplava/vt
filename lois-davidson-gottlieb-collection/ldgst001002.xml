@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst001002</dcterms:identifier>
+    <dcterms:title>Environment and Design in Housing, c. 1964. Manuscript (Ms1997-003)</dcterms:title>
+    <dcterms:description>Manuscript parts I and II of Gottlieb&apos;s book &quot;Environment and Design in Housing,&quot; which was based on the courses she taught at the College of the Holy Names and Alameda State College. The book was published by Macmillan Company in 1965. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>circa 1964</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Box 2, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Environment and Design in Housing</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/wc47018x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/Box2/Folder2/tiles/ldgst001002-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

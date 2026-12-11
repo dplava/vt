@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>VTCatalog_1931-1932</dcterms:identifier>
+    <dcterms:title>Course Catalog, 1931-32</dcterms:title>
+    <dcterms:description>Bulletin, Vol. XXV, No. 7. Annual course catalog of Virginia Polytechnic University: including campus maps; facility descriptions; lists of courses, schedules, students, and faculty; and other information relating to the operations of the institution. Virginia Polytechnic Institute published its annual catalog as an issue of the Bulletin of  the Virginia Polytechnic Institute from April 1908 - October 1989 inclusive.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Virginia Polytechnic Institute and State University</dcterms:subject>
+    <dcterms:date>1931-1932</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:format>application/pdf</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Course Catalogs</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/10a3ca8b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/LD5655.A3.C3/VTCatalog_1931-1932/Access/VTCatalog_1931-1932_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Virginia Polytechnic Institute and State University</dcterms:creator>
+</mdRecord>

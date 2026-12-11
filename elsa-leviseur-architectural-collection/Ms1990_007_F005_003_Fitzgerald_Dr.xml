@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_007_F005_003_Fitzgerald_Dr</dcterms:identifier>
+    <dcterms:title>Fitzgerald residence, Manhattan Beach, California, 1984. Architectural, structural, and electrical plans (Ms1990-007)</dcterms:title>
+    <dcterms:description>Architectural drawings, structural drawings, and electrical plans expressed as a foundation plan, framing plans, site plan, floor plans, elevations, sections, schedules, and details for the Fitzgerald residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1984</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Elsa Leviseur Architectural Collection, 1950-1990 (Ms1990-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/3a163267</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_007_Leviseur/tiles/Ms1990_007_F005_003_Fitzgerald_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Leviseur, Elsa</dcterms:creator>
+</mdRecord>

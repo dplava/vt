@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst018017</dcterms:identifier>
+    <dcterms:title>Hazel Street residence remodeling, April 1989. Floor plans (Ms1997-003)</dcterms:title>
+    <dcterms:description>Floor plans for remodeling of the residence at 280 Hazel Street.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1989-04</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>15 in. x 21 in.</dcterms:format>
+    <dcterms:format>38.1 cm x 53.34 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Folder 11</dcterms:isPartOf>
+    <dcterms:isPartOf>280 Hazel Street Remodeling</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/g4668z2v</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder11/tiles/ldgst018017-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

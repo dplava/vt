@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>prader-willi_syndrome_npy_neurons</dcterms:identifier>
+    <dcterms:title>Neuropeptide Y (NPY) Neurons in the Hypothalamus</dcterms:title>
+    <dcterms:description>This presentation looks at a special group of brain cells called Neuropeptide Y (NPY) neurons. These neurons are found in a part of the brain that receives signals from the body. When there are a higher number of NPY neurons, people tend to eat more food, which can lead to obesity.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Dr. Deborah Good</dcterms:contributor>
+    <dcterms:contributor>Dr. Christopher K.Thompson</dcterms:contributor>
+    <dcterms:contributor>Dr. Stu Tobet</dcterms:contributor>
+    <dcterms:date>2026/02/02</dcterms:date>
+    <dcterms:type>Minerva Presentation</dcterms:type>
+    <dcterms:isPartOf>Expression Patterns of Genes Involved in the Etiology of Prader-Willi Syndrome</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-NC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/af9bd2f9</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/prader-willi_syndrome/prader-willi_syndrome_npy_neurons/thumbnail_story4.jpg</edm:preview>
+    <dcterms:creator>Dr. Shadi Ariyanfar</dcterms:creator>
+    <dcterms:creator>Mira Yeoh</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,20 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_B001_F029_001_Cerami_Ms</dcterms:identifier>
+    <dcterms:title>Cerami residence, Shelter Island, New York, 1984-1985. Documents (Ms1995-007)</dcterms:title>
+    <dcterms:description>Outline specifications and revisions for the Cerami residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/086b9ad2</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Box1/tiles/Ms1995_007_B001_F029_001_Cerami_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

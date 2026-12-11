@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_F005_004_Architecture_Dr</dcterms:identifier>
+    <dcterms:title>Women in Architecture: An Exhibition of Work by Women, New York, New York, 1974. Posters (Ms1995-007)</dcterms:title>
+    <dcterms:description>Posters related to the &quot;Women in Architecture: An Exhibition of Work by Women&quot; gallery show organized by Piomelli. The first poster is a call for submissions and the second poster advertises the exhibition; box 2 in the Piomelli collection contains a large printed version of the design for the final call for submissions poster contained in oversize folder 5.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Posters</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>11 in. x 17 in.|27.94 cm x 43.18 cm</dcterms:format>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/c2031ceb</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Folder5/tiles/Ms1995_007_F005_004_Architecture_Dr-1/full/164,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

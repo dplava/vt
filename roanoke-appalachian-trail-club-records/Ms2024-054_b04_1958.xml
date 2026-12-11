@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2024-054_b04_1958</dcterms:identifier>
+    <dcterms:title>Roanoke Appalachian Trail Club Scrapbook: Fourteenth General Meeting at Mountain Lake, Virginia</dcterms:title>
+    <dcterms:description>A photograph album compiled by the Roanoke Appalachian Trail Club documenting the 14th General Meeting (Triennial) of the RATC at Mountain Lake, Virginia, May 31 – June 2, 1958, alongside post-meeting hikes, June 3 – 6, 1958. Approximately 50 black-and-white pictures with handwritten captions covers Sunday service on Bald Knob, the Campground, Cascades on Little Stony Creek, Geological Field Trip (led by Dr. Byron Nelson Cooper of Virginia Polytechnic Institute), and hikes on Pearis Mountain, Clover Hollow Mountain, Johns Creek Mountain / Salt Pond Mountain, and Tinker Mountain.</dcterms:description>
+    <dcterms:language>English</dcterms:language>
+    <dcterms:date>May 31 - June 6, 1958</dcterms:date>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:medium>Tan paper covered album with string binding containing photographic prints.</dcterms:medium>
+    <dcterms:format>application/pdf</dcterms:format>
+    <dcterms:isPartOf>Ms2024-054, Box 4</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/a4c0e1a2</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2024-054/Ms2024-054_b04_1958/Access/Ms2024-054_b04_1958_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Roanke Appalachian Trail Club</dcterms:creator>
+</mdRecord>

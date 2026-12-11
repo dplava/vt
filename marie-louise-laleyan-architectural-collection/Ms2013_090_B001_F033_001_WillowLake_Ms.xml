@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B001_F033_001_WillowLake_Ms</dcterms:identifier>
+    <dcterms:title>Project records for McDonald Development Company - Willow Lake Road house [not built], January 6, 1981 - April 5, 1981 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Invoice, site layout, floor plans (Job ID: DB-603)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1981</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 1, Folder 33</dcterms:isPartOf>
+    <dcterms:isPartOf>McDonald Development Company</dcterms:isPartOf>
+    <dcterms:isPartOf>Willow Lake Road House</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/db33f0a7</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B001_F033_001_WillowLake_Ms-1/full/192,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

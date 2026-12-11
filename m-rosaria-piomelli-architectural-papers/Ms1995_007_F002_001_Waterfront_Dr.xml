@@ -1,0 +1,20 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_F002_001_Waterfront_Dr</dcterms:identifier>
+    <dcterms:title>Red Hook Development waterfront plan, New York, New York, 1980-1991. Architectural drawings and plans (Ms1995-007)</dcterms:title>
+    <dcterms:description>Documents related to the Red Hook Development waterfront plans. Piomelli is listed as one of several contributing architects. Documents and drawings include a sectional map of New York, &quot;Reclaiming the City&apos;s Edge, Comprehensive Waterfront Plan,&quot; site plan with photographs, elevations, and perspectives of the &quot;Gateway from the Waterfront.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)|Site plans|Elevations (orthographic projections)|Photographs</dcterms:type>
+    <dcterms:medium>Photographic print - Color|Diazotypes (copies)|Printed ink</dcterms:medium>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/84cb3ec4</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Folder2/tiles/Ms1995_007_F002_001_Waterfront_Dr-1/full/241,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

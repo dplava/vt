@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B001_F007_001_PR_Ms</dcterms:identifier>
+    <dcterms:title>Project lists, work done under contract with other architectural firms, n.d. (Ms2013-088)</dcterms:title>
+    <dcterms:description>Lists of projects worked on for the following firms: Litchfield, Whiting, Panero, and Severud; Spaulding and Rex; and Smith, Powell, and Morgridge; items also include clippings</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Clippings</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 1, Folder 7</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/g9115n3r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box1/Ms2013_088_B1_Folder7/tiles/Ms2013_088_B001_F007_001_PR_Ms-1/full/205,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

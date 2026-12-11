@@ -1,0 +1,17 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B005_F002_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Laleyan Architects Projects, 1972 -2007 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Complete project list for Laleyan Architects spanning the architectural firm&apos;s life since its establishment in 1977 with Laleyan&apos;s work done in association with other firms also listed in an appendix; project descriptions</dcterms:description>
+    <dcterms:isPartOf>Ms2013-090, Box 5, Folder 2</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0e38f471</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B005_F002_001_Pro_Ms-1/full/193,/0/default.jpg</edm:preview>
+</mdRecord>

@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B003_F002_008_Pro_Ph</dcterms:identifier>
+    <dcterms:title>Unidentified restaurant, exhibition board, n.d. Photograph (Ms1998-022)</dcterms:title>
+    <dcterms:description>Photograph of a design drawing for an unidentified restaurant.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.75 in. x 11.75 in.</dcterms:format>
+    <dcterms:format>22.225 cm x 29.845 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 3, Folder 2</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/1543t78s</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box3/Ms1998_022_B3_Folder2/tiles/Ms1998_022_B003_F002_008_Pro_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

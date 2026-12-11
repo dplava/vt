@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2008_089_B003_004_Beach_Dr</dcterms:identifier>
+    <dcterms:title>Alterations to house for Mr. and Mrs. Robert S. Beach, San Francisco, California, 1959-1964 (Ms2008-089)</dcterms:title>
+    <dcterms:description>Architectural drawings and sketches expressed as specifications, elevations, and floor plans for renovations to the Beach residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Petaluma, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2008-089, Box 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Schlesinger House</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/3k26z369</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2008_089_Alexander/Ms2008_089_Box3/tiles/Ms2008_089_B003_004_Beach_Dr-1/full/222,/0/default.jpg</edm:preview>
+    <dcterms:creator>Alexander, Dorothy Baxter</dcterms:creator>
+</mdRecord>

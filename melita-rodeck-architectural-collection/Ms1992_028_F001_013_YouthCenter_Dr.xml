@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F001_013_YouthCenter_Dr</dcterms:identifier>
+    <dcterms:title>Youth Center, c. 1967. Concept drawings (Ms1992-028)</dcterms:title>
+    <dcterms:description>Two sheets of drawings showing interior and exterior spaces including a play area, lounge, and lobby.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>15 in. x 21.5 in.</dcterms:format>
+    <dcterms:format>38.1 cm x 54.61 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028, Folder 1</dcterms:isPartOf>
+    <dcterms:isPartOf>Youth Center</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/zx45n827</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder1/tiles/Ms1992_028_F001_013_YouthCenter_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

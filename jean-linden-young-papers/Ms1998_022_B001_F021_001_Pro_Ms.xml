@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B001_F021_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Education and outreach materials, correspondence, meeting minutes, resolutions, American Institute of Architects, November 23, 1970-February 17, 1972. Documents (Ms1998-022)</dcterms:title>
+    <dcterms:description>Documents related to work carried out in Young’s capacity as chair of the Task Group on Environmental Sensitivities and her involvement on other committees within the American Institute of Architects. The documents include 16 photographs and correspondence related to the implementation of environmental education programs and the establishment of curriculum guidelines.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>Photographic dimensions: 3.5 in. x 5 in.</dcterms:format>
+    <dcterms:format>8.89 cm x 12.7 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 1, Folder 21</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/xp55cn0f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box1/Ms1998_022_B1_Folder21/tiles/Ms1998_022_B001_F021_001_Pro_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

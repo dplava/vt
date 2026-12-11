@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_B001_F002_001_Per_Ms</dcterms:identifier>
+    <dcterms:title>Certificates, awards and diplomas, 1950-1976. Personal papers (Ms2013-023)</dcterms:title>
+    <dcterms:description>Certificates, awards, and diplomas issued to King, including certificates for confirmation, work at a carpenter&apos;s shop and construction site, membership to the National Institute for Architectural Education, and Pratt Institute certificates of recognition and training. Material also includes diplomas for high school, Hochschule für Bildende Künste, and a masters degree from the University of Pennsylvania.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Box 1, Folder 2</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/pb695083</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Box1/Ms2013_023_B1_Folder2/tiles/Ms2013_023_B001_F002_001_Per_Ms-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

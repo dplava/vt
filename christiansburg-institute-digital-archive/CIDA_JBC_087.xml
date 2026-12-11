@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_JBC_087</dcterms:identifier>
+    <dcterms:title>State VIAL Championship in Baseball 1951-1952</dcterms:title>
+    <dcterms:description>An award for the State Vial Championship in baseball awarded to Christiansburg Institute for the 1951-1952 season issued by the Virginia Interscholastic Association.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Banks, John F., 1910-1979</dcterms:contributor>
+    <dcterms:contributor>Paige, C. D.</dcterms:contributor>
+    <dcterms:contributor>The Virginia Interscholastic Association</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>1952</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>certificates</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>John F. Banks Collection [1910-1979]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/03ddec8a</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_JBC/tiles/CIDA_JBC_087-1/full/184,/0/default.jpg</edm:preview>
+    <dcterms:creator>The Virginia Interscholastic Association</dcterms:creator>
+</mdRecord>

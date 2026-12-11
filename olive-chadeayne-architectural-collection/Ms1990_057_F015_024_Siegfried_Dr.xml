@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F015_024_Siegfried_Dr</dcterms:identifier>
+    <dcterms:title>Siegfried residence, Del Mar, California, c. June 1940. Details (Ms1990-057)</dcterms:title>
+    <dcterms:description>Exterior door details for the residence for Mr. W.T. Siegfried. Includes detail drawings of exterior door opening in and opening out.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Del Mar, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>12 in. x 15.5 in.</dcterms:format>
+    <dcterms:format>30.48 cm x 39.37 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 15</dcterms:isPartOf>
+    <dcterms:isPartOf>Siegfried Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/s990755k</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder15/tiles/Ms1990_057_F015_024_Siegfried_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

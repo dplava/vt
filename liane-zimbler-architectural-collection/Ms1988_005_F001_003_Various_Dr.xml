@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_005_F001_003_Various_Dr</dcterms:identifier>
+    <dcterms:title>Residential housing projects, 1977. Floor plans, elevations, and sections (Ms1988-005)</dcterms:title>
+    <dcterms:description>Architectural drawings for the Auerbach-Stewart residence, Ross residence, and an unidentified residential project that are expressed as floor plans, elevations, and sections.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1977</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)|Floor plans (orthographic projections)|Elevations (orthographic projections)|Sections (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Liane Zimbler Architectural Collection, 1912-1982, 1993-1994 (Ms1988-005)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/bf8d1cb6</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_005_Zimbler/Ms1998_005_Folder1/tiles/Ms1988_005_F001_003_Various_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Zimbler, Liane</dcterms:creator>
+</mdRecord>

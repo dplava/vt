@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_WSC_025</dcterms:identifier>
+    <dcterms:title>Christiansburg Institute Scrapbook #2</dcterms:title>
+    <dcterms:description>A scrapbook, titled CII Scrapbook #2, compiled by Christiansburg Institute alumni, William Smith c. 2010s. This scrapbook has newspaper articles and reproduction photographs of students and life at Christiansburg Institute.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Smith, William, 1949-1966</dcterms:contributor>
+    <dcterms:contributor>Christiansburg Industrial Institute</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>2010/2019</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>scrapbooks</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>William Smith Collection [1949-1966]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/823148a5</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_WSC/tiles/CIDA_WSC_025-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Smith, William, 1949-1966</dcterms:creator>
+</mdRecord>

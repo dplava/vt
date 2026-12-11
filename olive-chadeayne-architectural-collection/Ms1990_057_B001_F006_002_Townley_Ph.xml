@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_B001_F006_002_Townley_Ph</dcterms:identifier>
+    <dcterms:title>Proposed remodeling of stable for Morris Townley, Del Mar, California, c. December 9, 1937. Presentation drawing (Ms1990-057)</dcterms:title>
+    <dcterms:description>Presentation drawing showing a floor plan and elevation for remodeling a stable for Mr. Morris Townley.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:spatial>Del Mar, California</dcterms:spatial>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms1990-057, Box 1</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1990-057, Box 1, Folder 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Townley Stable Remodeling</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/n511k70m</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Box1/tiles/Ms1990_057_B001_F006_002_Townley_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

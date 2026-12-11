@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F011_011_Yahraes_Dr</dcterms:identifier>
+    <dcterms:title>Yahraes residence alterations, Washington, D.C., July 1962. Floor plan (Ms1992-028)</dcterms:title>
+    <dcterms:description>Preliminary sketch showing first floor plan for alterations to the Yahraes residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>14.5 in. x 22.5 in.</dcterms:format>
+    <dcterms:format>36.83 cm x 57.15 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 11</dcterms:isPartOf>
+    <dcterms:isPartOf>Yahraes Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/cf75x770</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder11/tiles/Ms1992_028_F011_011_Yahraes_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

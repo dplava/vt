@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_F003_Per_Art_001</dcterms:identifier>
+    <dcterms:title>[Red bridge], n.d. Watercolor (Ms1994-016)</dcterms:title>
+    <dcterms:description>Watercolor and pen sketch of a small red bridge in a garden. </dcterms:description>
+    <dcterms:type>Travel sketches</dcterms:type>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>10 in. x 14 in.</dcterms:format>
+    <dcterms:format>25.4 cm x 35.56 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Folder 3</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/hr39h80r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Folder3/tiles/Ms1994_016_F003_Per_Art_001-1/full/182,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F006_013_Bahamas_Ms</dcterms:identifier>
+    <dcterms:title>Bahamas Nursing School, Nassau, Bahamas, June 1985. Sections (Ms2013-023)</dcterms:title>
+    <dcterms:description>Architectural drawings showing structural elements such as concrete stairs, ramp, and footings in sections A-A, B-B, and C-C for the entrance plaza of the Bahamas Nursing School.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:spatial>Nassau, Bahamas</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>30 in. x 42 in.</dcterms:format>
+    <dcterms:format>76.2 cm x 106.68 cm</dcterms:format>
+    <dcterms:format>Scale: 1/2 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Bahamas Nursing School</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/pf56vr9m</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder6/tiles/Ms2013_023_F006_013_Bahamas_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

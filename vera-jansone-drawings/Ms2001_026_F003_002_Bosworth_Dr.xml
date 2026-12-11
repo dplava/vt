@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2001_026_F003_002_Bosworth_Dr</dcterms:identifier>
+    <dcterms:title>BART Bosworth Station, San Francisco, California, 1964-1965. Site plans (Ms2001-026)</dcterms:title>
+    <dcterms:description>Site plans showing the Mission Line Bosworth Station plaza and mezzanine levels for the Bay Area Rapid Transit (BART) system project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1964-1965</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>30 in. x 41 in.</dcterms:format>
+    <dcterms:format>76.2 cm x 104.14 cm</dcterms:format>
+    <dcterms:isPartOf>Vera Jansone Drawings, c. 1940s, 1961-1975 (Ms2001-026)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d672e9d2</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2001_026_Jansone/tiles/Ms2001_026_F003_002_Bosworth_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Jansone, Vera</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F009_012_Novak_Dr</dcterms:identifier>
+    <dcterms:title>Novak residence and garage, Rancho Santa Fe, California, January 18, 1939. Plans, sections, and details (Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings of the Rancho Santa Fe residence and garage for Dr. and Mrs. J.E. Novak. Includes foundation plan, foundation details and sections, and plot plan; sheet 1. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 9</dcterms:isPartOf>
+    <dcterms:isPartOf>Novak Residence and Garage</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6k15vz7b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder9/tiles/Ms1990_057_F009_012_Novak_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

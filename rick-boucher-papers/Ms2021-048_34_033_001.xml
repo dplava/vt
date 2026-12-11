@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2021-048_34_033_001</dcterms:identifier>
+    <dcterms:title>Statement from Boucher about funding for Route 600</dcterms:title>
+    <dcterms:description>Newspaper clipping that is a statement from Boucher about funding for route 600 in V.A.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Newspapers</dcterms:subject>
+    <dcterms:subject>Mount Rogers National Recreation Area (Va.)</dcterms:subject>
+    <dcterms:date>June 4 1997</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>ink on paper</dcterms:medium>
+    <dcterms:format>Document</dcterms:format>
+    <dcterms:isPartOf>Rick Boucher Papers</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/a730d30f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2021-048/Ms2021-048_34_033_001/2021-048_34_033_001_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Boucher, Rick</dcterms:creator>
+</mdRecord>

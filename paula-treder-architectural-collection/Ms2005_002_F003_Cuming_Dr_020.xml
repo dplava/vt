@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_F003_Cuming_Dr_020</dcterms:identifier>
+    <dcterms:title>Layout, Cuming Household, Great Falls, South Carolina, December 22, 1968 (Ms2005-002)</dcterms:title>
+    <dcterms:description>Electrical &amp; mechanical layout, A residence for Cumings Household (8 of 8)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Great Falls, South Carolina</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>18 in. x 24 in. </dcterms:format>
+    <dcterms:format>45.72 cm x 60.69 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Cuming Residence</dcterms:isPartOf>
+    <dcterms:isPartOf>City of Great Falls</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/wj93z08z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Folder3/tiles/Ms2005_002_F003_Cuming_Dr_020-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Treder, Paula</dcterms:creator>
+</mdRecord>

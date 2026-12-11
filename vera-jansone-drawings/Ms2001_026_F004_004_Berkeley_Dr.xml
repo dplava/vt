@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2001_026_F004_004_Berkeley_Dr</dcterms:identifier>
+    <dcterms:title>BART Berkeley Station, San Francisco, California, 1964. Plan (Ms2001-026)</dcterms:title>
+    <dcterms:description>Plan showing a no-column design for the Bay Area Rapid Transit (BART) system Berkeley Station stop.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1964</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:format>36.5 in. x 41 in.</dcterms:format>
+    <dcterms:format>92.71 cm x 104.14 cm</dcterms:format>
+    <dcterms:isPartOf>Vera Jansone Drawings, c. 1940s, 1961-1975 (Ms2001-026)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/9173cfc6</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2001_026_Jansone/tiles/Ms2001_026_F004_004_Berkeley_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Jansone, Vera</dcterms:creator>
+</mdRecord>

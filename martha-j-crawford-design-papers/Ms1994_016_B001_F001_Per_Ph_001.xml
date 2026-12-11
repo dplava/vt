@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_B001_F001_Per_Ph_001</dcterms:identifier>
+    <dcterms:title>Portrait of Martha Crawford, n.d. Photograph (Ms1994-016)</dcterms:title>
+    <dcterms:description>Black and white portrait of Martha Crawford.</dcterms:description>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:format>5 in. x 4 in.</dcterms:format>
+    <dcterms:format>12.7 cm x 10.6 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Box 1, Folder 1</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6392tz1f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Box1/Ms1994_016_B001_Folder1/tiles/Ms1994_016_B001_F001_Per_Ph_001-1/full/204,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

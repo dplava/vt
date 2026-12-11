@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20250614_201922_ag</dcterms:identifier>
+    <dcterms:title>Henderson Amphitheatre</dcterms:title>
+    <dcterms:description>The Henderson Amphitheatre is a small, intimate outdoor venue located just behind Theatre 101 at 200 College Avenue, on the Virginia Tech Campus. This space is ideal for storytelling, small improv theatre groups, musical entertainment, and open-air teaching. The space has seating for approximately 50-60 people, with additional lawn space behind for lawn chairs and blankets.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2025-06-14 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/b0f9d932</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20250614_201922_ag-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Andrea Mei Gaoat (photographer)</dcterms:creator>
+</mdRecord>

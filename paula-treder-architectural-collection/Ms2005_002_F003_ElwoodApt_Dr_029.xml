@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_F003_ElwoodApt_Dr_029</dcterms:identifier>
+    <dcterms:title>Elwood Apartments, n.d. Floor plans, schedules, and elevations (Ms2005-002)</dcterms:title>
+    <dcterms:description>Partial first floor plan, cabinet elevations, and door and window schedules for Elwood Apartments, an 8-unit garden apartment for Charles Sanders.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.69 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Elwood Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8335cc8x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Folder3/tiles/Ms2005_002_F003_ElwoodApt_Dr_029-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Treder, Paula</dcterms:creator>
+</mdRecord>

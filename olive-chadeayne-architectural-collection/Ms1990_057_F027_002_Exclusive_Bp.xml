@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F027_002_Exclusive_Bp</dcterms:identifier>
+    <dcterms:title>Exclusive Flower shop, San Diego, California, June 14, 1940. Interior elevations (Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings for Exclusive Flower  Shop in San Diego, California. This drawing contains north, south, east, and west interior elevations of the sales room, and west, south, and east interior elevations in the alcove.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>San Diego, California</dcterms:spatial>
+    <dcterms:medium>Blueprints</dcterms:medium>
+    <dcterms:format>16.5 in. x 30 in.</dcterms:format>
+    <dcterms:format>41.91 cm x 76.2 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 27</dcterms:isPartOf>
+    <dcterms:isPartOf>Exclusive Flower Shop</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/p394gb5t</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder27/tiles/Ms1990_057_F027_002_Exclusive_Bp-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

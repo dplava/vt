@@ -1,0 +1,47 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_SAC_005</dcterms:identifier>
+    <dcterms:title>Samuel Comfort, principal, Monthly Report, undated</dcterms:title>
+    <dcterms:description>One undated monthly report written by Samuel Comfort about Christiansburg Institute from an unknown year. Includes statistics about Christiansburg Institute.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Comfort, Samuel</dcterms:contributor>
+    <dcterms:contributor>Christiansburg Industrial Institute</dcterms:contributor>
+    <dcterms:subject>African American youth -- Education -- Southern States</dcterms:subject>
+    <dcterms:subject>African Americans -- Education -- Southern States</dcterms:subject>
+    <dcterms:subject>African Americans -- Education -- Virginia</dcterms:subject>
+    <dcterms:subject>African Americans -- Services for -- Southern States</dcterms:subject>
+    <dcterms:subject>American periodicals</dcterms:subject>
+    <dcterms:subject>Charities -- Pennsylvania</dcterms:subject>
+    <dcterms:subject>Charities -- Pennsylvania -- Philadelphia</dcterms:subject>
+    <dcterms:subject>Education -- Southern States</dcterms:subject>
+    <dcterms:subject>Freedmen -- Education -- Southern States</dcterms:subject>
+    <dcterms:subject>Freedmen -- Services for -- Southern States</dcterms:subject>
+    <dcterms:subject>Freedmen -- Southern States</dcterms:subject>
+    <dcterms:subject>Friends&apos; Association of Philadelphia and Its Vicinity, for the Relief of Colored Freedmen</dcterms:subject>
+    <dcterms:subject>Friends’ Freedmen’s Association</dcterms:subject>
+    <dcterms:subject>Nonprofit organizations -- Southern States</dcterms:subject>
+    <dcterms:subject>Quakers -- Pennsylvania</dcterms:subject>
+    <dcterms:subject>Quakers -- Societies, etc.</dcterms:subject>
+    <dcterms:subject>Schools -- Southern States</dcterms:subject>
+    <dcterms:subject>Society of Friends -- Charities -- Records and correspondence</dcterms:subject>
+    <dcterms:subject>Society of Friends -- Education</dcterms:subject>
+    <dcterms:subject>Trade schools -- Virginia</dcterms:subject>
+    <dcterms:subject>United States -- History -- Civil War, 1861-1865 -- African Americans</dcterms:subject>
+    <dcterms:subject>Women in charitable work -- Pennsylvania</dcterms:subject>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>administrative records</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>School Annuals Collection [1888-1925]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/165a5b5c</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_SAC/tiles/CIDA_SAC_005-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Comfort, Samuel</dcterms:creator>
+</mdRecord>

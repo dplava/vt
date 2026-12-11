@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F007_012_LaJollaFed_Dr</dcterms:identifier>
+    <dcterms:title>Residence and garage for La Jolla Building and Loan Co., La Jolla, California, February 11, 1938. Floor plan, foundation plan, sections, plot plan, and elevations (Ms1990-057)</dcterms:title>
+    <dcterms:description>Floor plan, foundation plan, plot and roof plan, and interior and exterior elevations for a residence and garage for the La Jolla Building and Loan Company; sheet 1.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>La Jolla, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>19.5 in. x 36 in.</dcterms:format>
+    <dcterms:format>49.53 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>La Jolla Building and Loan Company</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8m37671f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder7/tiles/Ms1990_057_F007_012_LaJollaFed_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

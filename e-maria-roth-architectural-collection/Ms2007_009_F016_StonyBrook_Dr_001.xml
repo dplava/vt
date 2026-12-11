@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F016_StonyBrook_Dr_001</dcterms:identifier>
+    <dcterms:title>Outdoor Nature Education Area, Stony Brook-Millstone Watershed Association, Inc., Pennington, New Jersey, March 1977. Site plan (Ms2007-009)
+</dcterms:title>
+    <dcterms:description>Site plan showing location, roads, and planting areas.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Pennington, New Jersey</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>29 in. x 39.5 in.</dcterms:format>
+    <dcterms:format>73.66 cm x 100.33 cm</dcterms:format>
+    <dcterms:format>Scale: 1 in. = 50 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 16</dcterms:isPartOf>
+    <dcterms:isPartOf>Outdoor Nature Education Area</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/j246h491</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder16/tiles/Ms2007_009_F016_StonyBrook_Dr_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

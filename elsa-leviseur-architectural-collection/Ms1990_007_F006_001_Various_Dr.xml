@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_007_F006_001_Various_Dr</dcterms:identifier>
+    <dcterms:title>Documentation of various projects, n.d. Photographs, drawings, and posters (Ms1990-007)</dcterms:title>
+    <dcterms:description>Documentation of various projects by Leviseur that includes photostats, photographs, sketches, posters, and presentations boards. The represented projects include Women in Environmental Design posters, Hollywood Bowl posters, a Wilshire Boulevard poster, landscape sketches, landscape architecture thesis images, and photographs of residential interiors.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>n.d.</dcterms:date>
+    <dcterms:type>Ephemera</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Stats (copies)</dcterms:medium>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Elsa Leviseur Architectural Collection, 1950-1990 (Ms1990-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f4adbe08</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_007_Leviseur/tiles/Ms1990_007_F006_001_Various_Dr-1/full/192,/0/default.jpg</edm:preview>
+    <dcterms:creator>Leviseur, Elsa</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F002_036_Sheffield_Dr</dcterms:identifier>
+    <dcterms:title>Sheffield residence, Hadlyme, Connecticut, September 1, 1959. Elevations and section (Ms1988-017)</dcterms:title>
+    <dcterms:description>Detail drawings for the residence for Mr. and Mrs. Alfred C. Sheffield shown as interior elevations and sections; job 177.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Hadlyme, Connecticut</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>10 in. x 16 in.</dcterms:format>
+    <dcterms:format>25.4 cm x 40.64 cm</dcterms:format>
+    <dcterms:format>Scale: 1/8 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Sheffield Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/gp79hk78</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder2/tiles/Ms1988_017_F002_036_Sheffield_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Pfeiffer, Alberta, 1899-1994</dcterms:creator>
+</mdRecord>

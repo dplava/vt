@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F024_003_StThomas_Dr</dcterms:identifier>
+    <dcterms:title>Saint Thomas Parish, archbishop&apos;s private chapel, Tukwila, Washington, n.d. Presentation drawing (Ms1992-028)</dcterms:title>
+    <dcterms:description>Drawing of an interior with a simple altar and decorative panel. Work was completed as part of Rodeck&apos;s Regina Institute of Sacred Art. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:spatial>Tukwila, Washington</dcterms:spatial>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:format>17 in. x 20 in.</dcterms:format>
+    <dcterms:format>43.18 cm x 50.8 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028, Folder 24</dcterms:isPartOf>
+    <dcterms:isPartOf>Saint Thomas Parish</dcterms:isPartOf>
+    <dcterms:isPartOf>Regina Institute of Sacred Art</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rf16rz9z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder24/tiles/Ms1992_028_F024_003_StThomas_Dr-1/full/212,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>bcvst011009</dcterms:identifier>
+    <dcterms:title>Gertrude G. Meredith to James C. Biddle, June 29, 1862</dcterms:title>
+    <dcterms:description>Gertrude G. Meredith to James C. Biddle from Atlantic City, New Jersey, discussing the weather, acquaintances present, the rooms at the hotel she is sharing with family, how much she misses Biddle, and hopes that he has recovered from his fever.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>United States--History--Civil War, 1861-1865</dcterms:subject>
+    <dcterms:date>June 29, 1862</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>pencil/ink script on paper</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>James C. and Gertrude (Meredith) Biddle Family Correspondence</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7996ce45</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2024-105/tiles/bcvst011009-1/full/161,/0/default.jpg</edm:preview>
+    <dcterms:creator>Meredith, Gertrude G.</dcterms:creator>
+</mdRecord>

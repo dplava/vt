@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B002_F004_001_Enna_Ms</dcterms:identifier>
+    <dcterms:title>Project records for Enna Residence addition, Oakland, California, September 1, 1977 - December 14, 1977 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Memorandum regarding deck addition to private residence, preliminary sketches (by Laleyan and owner), plans</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1977</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-090, Box 2, Folder 4</dcterms:isPartOf>
+    <dcterms:isPartOf>Enna Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f1d4ffed</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B002_F004_001_Enna_Ms-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

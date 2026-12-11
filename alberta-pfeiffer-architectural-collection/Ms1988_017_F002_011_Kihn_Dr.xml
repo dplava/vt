@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F002_011_Kihn_Dr</dcterms:identifier>
+    <dcterms:title>Proposed alterations to Kihn residence, Hadlyme, Connecticut, c. 1938. Floor plan (Ms1988-017)</dcterms:title>
+    <dcterms:description>Floor plan sketch with calculations and notes for proposed alterations to the residence of Mr. and Mrs. W. Langdon Kihn.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Hadlyme, Connecticut</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>14.5 in. x 19 in.</dcterms:format>
+    <dcterms:format>36.83 cm x 48.26 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Kihn Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/j5743f9v</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder2/tiles/Ms1988_017_F002_011_Kihn_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Pfeiffer, Alberta, 1899-1994</dcterms:creator>
+</mdRecord>

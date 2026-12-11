@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F007_009_Good_Dr</dcterms:identifier>
+    <dcterms:title>Good residence, Rancho Santa Fe, California, February 4,  1938. Elevations (Ms1990-057)</dcterms:title>
+    <dcterms:description>North, south, east, and west exterior elevations and interior elevations showing kitchen and living room views for a residence for Mrs. Frank Good; sheet 3.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>23 in. x 36 in.</dcterms:format>
+    <dcterms:format>58.42 cm x 91.44 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>Residence and Guest Cottage for Mrs. Frank Good</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/x685rz5s</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder7/tiles/Ms1990_057_F007_009_Good_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

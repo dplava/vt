@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20241103_170715_ad</dcterms:identifier>
+    <dcterms:title>Gilbert Place</dcterms:title>
+    <dcterms:description>The new Gilbert Place building in downtown Blacksburg, Virginia is a mixed-use project developed by the Virginia Tech Foundation, a non-profit that supports the Virginia Tech University and its initiatives. The $100 million, 256,000 square-foot, six-story building serves both the campus and the community, with four floors of office space leased to the university, retail and restaurants on the ground floor, as well as a rooftop restaurant. Two floors are dedicated to the university’s Department of Computer Science and College of Engineering, which have a focus of supplying talent for Amazon’s new HQ2 campus in Northern Virginia.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2024-11-03 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6f1f74d4</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20241103_170715_ad-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Andrea Mei Gaoat (photographer)</dcterms:creator>
+</mdRecord>

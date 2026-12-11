@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F016_009_Coller_Dr</dcterms:identifier>
+    <dcterms:title>Apartment and store remodeling for Harry Coller, Washington, D.C., July 1966. Floor plans, elevations, and sections (Ms1992-028)</dcterms:title>
+    <dcterms:description>Plot plan; first and typical floor plans; sections; and north and south elevations for an apartment and store remodeling design for Harry Coller.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 38 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 96.52 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 16</dcterms:isPartOf>
+    <dcterms:isPartOf>Coller Store</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0m88rc35</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder16/tiles/Ms1992_028_F016_009_Coller_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

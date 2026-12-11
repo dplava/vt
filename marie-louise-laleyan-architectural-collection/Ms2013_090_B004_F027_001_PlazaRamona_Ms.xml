@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B004_F027_001_PlazaRamona_Ms</dcterms:identifier>
+    <dcterms:title>Specifications issued for building permit, Plaza and Ramona Apartment rehabilitation, December 21, 1995 - April 5, 1996 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Outline specifications, newsletter for TNDC (Tenderloin Neighborhood Development Corporation) (Job ID: WBL95)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1995-1996</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Newsletters</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 4, Folder 27</dcterms:isPartOf>
+    <dcterms:isPartOf>Plaza and Ramona Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/57f3fd24</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B004_F027_001_PlazaRamona_Ms-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

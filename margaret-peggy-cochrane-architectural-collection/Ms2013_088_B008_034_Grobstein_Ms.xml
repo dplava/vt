@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B008_034_Grobstein_Ms</dcterms:identifier>
+    <dcterms:title>Project files related to Grobstein Residence, September 29, 1986 - January 3, 1987 (Ms2013-088)</dcterms:title>
+    <dcterms:description>A letter addressed to Sidney Grobstein concerning a geological and soil engineering report (3 pages) and a plan correction sheet</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:spatial>Tarzana, California</dcterms:spatial>
+    <dcterms:spatial>34.17333, -118.55306</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 8</dcterms:isPartOf>
+    <dcterms:isPartOf>Grobstein Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/nc254w76</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box8/tiles/Ms2013_088_B008_034_Grobstein_Ms-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

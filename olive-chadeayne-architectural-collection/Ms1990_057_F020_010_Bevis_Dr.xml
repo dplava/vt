@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F020_010_Bevis_Dr</dcterms:identifier>
+    <dcterms:title>Bevis Residence, Patterson, California, March 26, 1949. Preliminary plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Architectural drawings of a ranch house for the Bevis family, Albert and Betty, Charles, Miriam, and Anne, to be built near Patterson, California. This drawing includes scheme 4 of a preliminary floor plan within a site plan.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Patterson, California</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>18.5 in. x 36 in.</dcterms:format>
+    <dcterms:format>46.99 cm x 91.44 cm</dcterms:format>
+    <dcterms:format>Scale: 1/8 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 20</dcterms:isPartOf>
+    <dcterms:isPartOf>Bevis Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8h971t6w</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder20/tiles/Ms1990_057_F020_010_Bevis_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

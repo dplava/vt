@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>cbcst005010</dcterms:identifier>
+    <dcterms:title>Lifeboat Installation Proposal</dcterms:title>
+    <dcterms:description>A drawing from the &quot;Lifeboats&quot; series featuring mixed medium on paper. This piece was the proposal for a for a local gallery to build a collaborative installation with community-donated wood serving as the boat structure. This specific proposal was not accepted, but the sculpture has been built and rebuilt for many proceeding installations.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Art</dcterms:subject>
+    <dcterms:subject>Art exhibitions</dcterms:subject>
+    <dcterms:subject>Virginia</dcterms:subject>
+    <dcterms:date>2018</dcterms:date>
+    <dcterms:type>Image</dcterms:type>
+    <dcterms:spatial>Floyd, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>mixed media</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Charlie Brouwer Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Lifeboats</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/22ee9e37</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/cbcst005/tiles/cbcst005010-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Brouwer, Charlie, 1946 -</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F002_022_ArchbishopChapel_Dr</dcterms:identifier>
+    <dcterms:title>Archbishop&apos;s private chapel, n.d. Perspective drawing (Ms1992-028)</dcterms:title>
+    <dcterms:description>Perspective drawing showing a view toward the altar with decorative wall and a diazotype copy of the drawing with hand sketching of a religious figure on the upper wall area.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Perspective views (images)</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:format>18 in. x 23 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 58.42 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Archbishop&apos;s private chapel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/mf60th2p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder2/tiles/Ms1992_028_F002_022_ArchbishopChapel_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

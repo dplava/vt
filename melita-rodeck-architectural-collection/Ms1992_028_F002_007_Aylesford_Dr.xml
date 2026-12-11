@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F002_007_Aylesford_Dr</dcterms:identifier>
+    <dcterms:title>Aylesford Chapel, The National Scapular Center, Downers Grove, Illinois, October 10, 1959. Floor plan and sections (Ms1992-028)</dcterms:title>
+    <dcterms:description>Preliminary drawing showing floor plan and sections for Aylesford Chapel, The National Scapular Center.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Downers Grove, Illinois</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>20.5 in. x 28.5 in.</dcterms:format>
+    <dcterms:format>52.07 cm x 72.39 cm</dcterms:format>
+    <dcterms:format>Scale: 1/8 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Aylesford, The National Scapular Center</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7m80hj3g</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder2/tiles/Ms1992_028_F002_007_Aylesford_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

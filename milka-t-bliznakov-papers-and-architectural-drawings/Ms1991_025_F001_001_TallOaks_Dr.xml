@@ -1,0 +1,18 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1991_025_F001_001_TallOaks_Dr</dcterms:identifier>
+    <dcterms:title>Milka T. Bliznakov Papers and Architectural Drawings, 1946-2010 (Ms1991-025)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as a site plan; floor plans; elevations; foundation plan; mechanical plans; framing plans; and stair, kitchen and bathroom details for a residence at 2873 Tall Oaks, lot no. 6 at Stroubles Mill. Some of the pages have handwritten notations on the drawings.</dcterms:description>
+    <dcterms:isPartOf>Milka T. Bliznakov Papers and Architectural Drawings, 1946-2010 (Ms1991-025)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/a41cbc4d</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1991_025_Bliznakov/Ms1991_025_Folder1/tiles/Ms1991_025_F001_001_TallOaks_Dr-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Bliznakov, Milka</dcterms:creator>
+</mdRecord>

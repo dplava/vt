@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F006_003_Residence_Dr</dcterms:identifier>
+    <dcterms:title>Residential building, n.d. Drawing (Ms1992-028)</dcterms:title>
+    <dcterms:description>Drawing of an unidentified building showing a yard with a pond and a stone pathway.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>19 in. x 28 in.</dcterms:format>
+    <dcterms:format>48.26 cm x 71.12 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 6</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d751gc86</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder6/tiles/Ms1992_028_F006_003_Residence_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

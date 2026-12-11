@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_B001_F005_001_Per_Ms</dcterms:identifier>
+    <dcterms:title>Scholarships and awards, 1964. Documents (Ms2013-023)</dcterms:title>
+    <dcterms:description>Applications, correspondence, awards, and recommendations related to the Airlift Memorial and Fulbright scholarships. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Box 1, Folder 5</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7931kt88</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Box1/Ms2013_023_B1_Folder5/tiles/Ms2013_023_B001_F005_001_Per_Ms-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

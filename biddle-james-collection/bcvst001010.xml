@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>bcvst001010</dcterms:identifier>
+    <dcterms:title>James C. Biddle to Gertrude G. Meredith, November 18, 1861</dcterms:title>
+    <dcterms:description>First Lieutenant James C. Biddle writes to Gertrude G. Meredith from Fort Hatteras, North Carolina, discussing love and care for Gertude, nicknamed &quot;Diddy,&quot; avoidance of illness, review of troops with Brigadier General Thomas R. Williams, the arrival and departure of the Minnesota, and an amusing letter.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>United States--History--Civil War, 1861-1865</dcterms:subject>
+    <dcterms:date>November 18, 1861</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>pencil/ink script on paper</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>James C. and Gertrude (Meredith) Biddle Family Correspondence</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5237e67e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2024-105/tiles/bcvst001010-1/full/203,/0/default.jpg</edm:preview>
+    <dcterms:creator>Biddle, James C.</dcterms:creator>
+</mdRecord>

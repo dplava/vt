@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B003_F002_001_Kiprov_Ph</dcterms:identifier>
+    <dcterms:title>Photographs of Kiprov Penthouse remodel, c. 1986 - July 1, 1987</dcterms:title>
+    <dcterms:description>3 photographs of interior of penthouse before and after remodeling (Job ID: KPR87)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>circa 1986</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Interior design</dcterms:type>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 3, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Kiprov Penthouse</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/2ef521d8</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B003_F002_001_Kiprov_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

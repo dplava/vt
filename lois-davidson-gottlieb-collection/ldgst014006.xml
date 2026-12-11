@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst014006</dcterms:identifier>
+    <dcterms:title>Vanian residence, Khartoum, Sudan, 1972. Sections, details, and elevations (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as sections, details, and elevations for the Vanian residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1972</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Khartoum, Sudan</dcterms:spatial>
+    <dcterms:medium>Blueprints</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1997-003, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>Vanian Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f306gj15</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder7/tiles/ldgst014006-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

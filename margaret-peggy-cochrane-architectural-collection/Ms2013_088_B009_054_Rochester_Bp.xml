@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B009_054_Rochester_Bp</dcterms:identifier>
+    <dcterms:title>Rochester Avenue Apartments, c. 1970. Foundation and framing details (Ms2013-088) </dcterms:title>
+    <dcterms:description>Sheet 20: foundation and framing details (Project ID: 68040)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Los Angeles, California</dcterms:spatial>
+    <dcterms:spatial>34.05, -118.25</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 9</dcterms:isPartOf>
+    <dcterms:isPartOf>Rochester Avenue Apartments (508 Unit Apartment Project)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rt43sq45</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box9/tiles/Ms2013_088_B009_054_Rochester_Bp-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_RolledDrawings_004_Entwurf_Dr</dcterms:identifier>
+    <dcterms:title>Entwurf fur ein kinder walderholungsheim, c. 1930s. Sections and details (Ms1992-028)</dcterms:title>
+    <dcterms:description>Detail and section drawings of windows and doors for a multistory building design; this design was likely completed as part of Rodeck&apos;s architectural studies at Vienna Polytechnic.</dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:format>24 in. x 30 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 76.2 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Rolled drawings</dcterms:isPartOf>
+    <dcterms:isPartOf>Entwurf fur ein kinder walderholungsheim</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/g216444p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_RolledDrawings/tiles/Ms1992_028_RolledDrawings_004_Entwurf_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

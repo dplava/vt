@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B008_036_CourtauldsCanadaLtd_Bp</dcterms:identifier>
+    <dcterms:title>Courtaulds Canada Ltd., April 5, 1946. 11.5 Kv Cable Layout (Ms2013-088)</dcterms:title>
+    <dcterms:description>Historical document: electrical plan for textile mill (Project ID: 4510-A)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 8</dcterms:isPartOf>
+    <dcterms:isPartOf>Courtaulds Canada Limited</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/nw512t1j</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box8/tiles/Ms2013_088_B008_036_CourtauldsCanadaLtd_Bp-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

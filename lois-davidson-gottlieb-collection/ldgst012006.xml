@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst012006</dcterms:identifier>
+    <dcterms:title>Park residence, Ken Lake, Washington, 1979. Floor plans, plot plan, grading plan, sections, and elevations (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as floor plans, plot plan, grading plan, sections, and elevations for the Park residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1979</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Ken Lake, Washington</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 31 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 78.74 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Folder 5</dcterms:isPartOf>
+    <dcterms:isPartOf>Park Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/hr11q40x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder5/tiles/ldgst012006-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

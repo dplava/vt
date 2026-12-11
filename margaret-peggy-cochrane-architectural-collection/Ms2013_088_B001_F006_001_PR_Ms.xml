@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B001_F006_001_PR_Ms</dcterms:identifier>
+    <dcterms:title>Project files, Cochrane&apos;s personal firm, c. 1981 (Ms2013-088)</dcterms:title>
+    <dcterms:description>Several project-related documents, including application for inspection, calculations and schedule, notes and descriptions, and one Department of Building and Safety pamphlet on typical one- and two-story construction details for wood-frame buildings; identifiable projects include Friedmann [1162], Moran [4591], and Sargent [6181] residences</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:spatial>Los Angeles, California</dcterms:spatial>
+    <dcterms:spatial>34.05, -118.25</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 1, Folder 6</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/xx61n61q</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box1/Ms2013_088_B1_Folder6/tiles/Ms2013_088_B001_F006_001_PR_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

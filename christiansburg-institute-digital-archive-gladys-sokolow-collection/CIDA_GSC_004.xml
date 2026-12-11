@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_GSC_004</dcterms:identifier>
+    <dcterms:title>Pine[y] Woods, Report Card, 1935 Waymon Pack</dcterms:title>
+    <dcterms:description>A 7th grade report card for Waymon Pack from Pine Woods School issued on May 15th, 1935.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Pack, Waymon</dcterms:contributor>
+    <dcterms:contributor>Pine Woods School</dcterms:contributor>
+    <dcterms:contributor>Sokolow, Gladys</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>May 15th, 1935</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>certificates</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Gladys Sokolow Collection [c.1900-2011]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5545f8ac</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_GSC/tiles/CIDA_GSC_004-1/full/152,/0/default.jpg</edm:preview>
+    <dcterms:creator>Public Schools of Montgomery County, Virginia</dcterms:creator>
+</mdRecord>

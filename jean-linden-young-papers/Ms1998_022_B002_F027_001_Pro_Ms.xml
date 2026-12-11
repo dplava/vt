@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B002_F027_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Materials related to l&apos;Union Internationale des Femmes Architects (International Association of Women Architects) membership, July 30, 1979-June 1988. Documents and notes (Ms1998-022)</dcterms:title>
+    <dcterms:description>A letter with forwarded enclosure from Seattle architect Julie Coryell, typed notes from a UIFA (l&apos;Union Internationale des Femmes Architects) meeting in Washington, D.C., several UIFA membership listings that were originally issued in 1980, then amended and updated in 1988.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 2, Folder 27</dcterms:isPartOf>
+    <dcterms:isPartOf>International Union of Women Architects</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/tx44qc9q</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box2/Ms1998_022_B2_Folder27/tiles/Ms1998_022_B002_F027_001_Pro_Ms-1/full/174,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

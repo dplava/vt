@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_025_EconLab_Dr_F002_009</dcterms:identifier>
+    <dcterms:title>Economics Laboratory Inc., Industry, California, September 30, 1975. Floor plan, schedules, and details (Ms1990-025)</dcterms:title>
+    <dcterms:description>Tables of building descriptions, sample detail drawings (doors and windows), office floor plan, and section drawings (A-5).</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Industry, California</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>15 in. x 21 in.</dcterms:format>
+    <dcterms:format>38.1 cm x 53.34 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-025</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1990-025, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Economics Laboratory Inc.</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/z068520x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_025_Rudoff/Ms1990_025_Folder2/tiles/Ms1990_025_EconLab_Dr_F002_009-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rudoff, Lorraine, 1920-</dcterms:creator>
+</mdRecord>

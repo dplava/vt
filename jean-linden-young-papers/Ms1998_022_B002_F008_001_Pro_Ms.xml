@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B002_F008_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Papers related to Young&apos;s work on the AIA Task Force on Women in Architecture, December 18, 1975-February 1976. Documents (Ms1998-022)</dcterms:title>
+    <dcterms:description>AIA (American Institute of Architects) literature: &quot;Policy Statement on Women in Architecture, a Task Force report,&quot; &quot;Affirmative Action Plan for the Integration of Women in the Architectural Profession and the American Institute of Architects,&quot; and a celebratory letter from  task force chair Judith Edelman.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 2, Folder 8</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5w85335f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box2/Ms1998_022_B2_Folder8/tiles/Ms1998_022_B002_F008_001_Pro_Ms-1/full/206,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

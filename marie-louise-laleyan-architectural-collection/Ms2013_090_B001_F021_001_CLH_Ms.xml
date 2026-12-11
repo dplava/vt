@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B001_F021_001_CLH_Ms</dcterms:identifier>
+    <dcterms:title>Project records for California League of the Handicapped building renovations, November 4, 1983 - December 19, 1988 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Preliminary reports/feasibility studies presented to the CLH Board of Directors, correspondence, 3 photographs of exterior, sketches, notes (Job ID: CLH84)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1983-1988</dcterms:date>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Clippings</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 1, Folder 21</dcterms:isPartOf>
+    <dcterms:isPartOf>California League for the Handicapped</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/116aaa47</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B001_F021_001_CLH_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

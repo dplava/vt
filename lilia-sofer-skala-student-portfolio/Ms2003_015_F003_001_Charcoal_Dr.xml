@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2003_015_F003_001_Charcoal_Dr</dcterms:identifier>
+    <dcterms:title>Figure studies and architectural details, c. 1915-1917. Drawings (Ms2003-015)</dcterms:title>
+    <dcterms:description>Charcoal drawings showing figure studies, a study of a face from a relief carving, and an architectural detail of the top of a column.</dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:date>circa 1915-1917</dcterms:date>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Charcoal</dcterms:medium>
+    <dcterms:isPartOf>Lilia Sofer Skala Student Portfolio, 1915-1920, 2003, n.d. (Ms2003-015)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/e14d9b58</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2003_015_Skala/Ms2003_015_Folder3/tiles/Ms2003_015_F003_001_Charcoal_Dr-1/full/205,/0/default.jpg</edm:preview>
+    <dcterms:creator>Skala, Lilia Sofer, 1896-1994</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>bcvst003010</dcterms:identifier>
+    <dcterms:title>James C. Biddle to Gertrude G. Biddle, April 25, 1863</dcterms:title>
+    <dcterms:description>Major James C. Biddle writes to Gertrude G. Biddle from 5th Corps Head Quarters [Stoneman&apos;s Station, Virginia], discussing family updates and military news such as the lack of a draft.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>United States--History--Civil War, 1861-1865</dcterms:subject>
+    <dcterms:date>April 25, 1863</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>pencil/ink script on paper</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>James C. and Gertrude (Meredith) Biddle Family Correspondence</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/dc0508bf</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2024-105/tiles/bcvst003010-1/full/198,/0/default.jpg</edm:preview>
+    <dcterms:creator>Biddle, James C.</dcterms:creator>
+</mdRecord>

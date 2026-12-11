@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F002_041_Garfinkel_Dr</dcterms:identifier>
+    <dcterms:title>Garfinkel residence, Hadlyme, Connecticut, May 26, 1956. Floor plans, sections, and elevations (Ms1988-017)</dcterms:title>
+    <dcterms:description>Basement and second floor plans, stair elevations, and roof sections for the residence for Mr. and Mrs. Herman Garfinkel; job 165.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Hadlyme, Connecticut</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>18 in. x 26.5 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 67.31</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Garfinkel Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/q5475c5w</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder2/tiles/Ms1988_017_F002_041_Garfinkel_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Pfeiffer, Alberta, 1899-1994</dcterms:creator>
+</mdRecord>

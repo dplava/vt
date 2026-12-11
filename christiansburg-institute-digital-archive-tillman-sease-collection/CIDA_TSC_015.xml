@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_TSC_015</dcterms:identifier>
+    <dcterms:title>Benefit Bowl Flyer, undated</dcterms:title>
+    <dcterms:description>An event flyer for the Benefit Bowl for the benefit of the Blacksburg District recreational field drive, a game between the Blacksburg Trotters and the Christiansburg Institute Tigers at Miles Stadium, undated.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Sease, Tillman, 1948-1997</dcterms:contributor>
+    <dcterms:contributor>John Sears</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>unknown</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>ephemera</dcterms:medium>
+    <dcterms:format>image/jpeg</dcterms:format>
+    <dcterms:isPartOf>Christiansburg Institute Digital Archive</dcterms:isPartOf>
+    <dcterms:isPartOf>Tillman R. Sease Collection [1948-1997]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f24c6d9e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_TSC/tiles/CIDA_TSC_015-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Blacksburg District</dcterms:creator>
+</mdRecord>

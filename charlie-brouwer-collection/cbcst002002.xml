@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>cbcst002002</dcterms:identifier>
+    <dcterms:title>Most of the time they kept their ladders in storage on their garages</dcterms:title>
+    <dcterms:description>A drawing from the &quot;Now I Lay Me&quot; series featuring mixed medium on paper</dcterms:description>
+    <dcterms:description>Now I Lay Me #3</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Art</dcterms:subject>
+    <dcterms:subject>Art exhibitions</dcterms:subject>
+    <dcterms:date>2012</dcterms:date>
+    <dcterms:type>Image</dcterms:type>
+    <dcterms:spatial>Floyd, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>mixed media</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Charlie Brouwer Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Now I Lay Me...</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/73caf699</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/cbcst002/tiles/cbcst002002-1/full/182,/0/default.jpg</edm:preview>
+    <dcterms:creator>Brouwer, Charlie, 1946 -</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2021-048_42_068_001</dcterms:identifier>
+    <dcterms:title>Advanced Metering Statement</dcterms:title>
+    <dcterms:description>Statement given by Boucher on the use of advanced electricity metering for consumers</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Electricity</dcterms:subject>
+    <dcterms:date>April 2001</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>ink on paper</dcterms:medium>
+    <dcterms:format>Document</dcterms:format>
+    <dcterms:isPartOf>Rick Boucher Papers</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/90aad6fe</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2021-048/tiles/Ms2021-048_42_068_001-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Boucher, Rick</dcterms:creator>
+</mdRecord>

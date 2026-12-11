@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F006_003_Naftzger_Dr</dcterms:identifier>
+    <dcterms:title>Naftzger residence, Del Mar, California, August 26, 1938. Details (Ms1990-057)</dcterms:title>
+    <dcterms:description>Interior and exterior door, window, and siding detail drawings for a residence for Mr. and Mrs. Roy E. Naftzger.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Del Mar, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>22 in. x 36 in.</dcterms:format>
+    <dcterms:format>55.88 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Naftzger Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/sg240q6x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder6/tiles/Ms1990_057_F006_003_Naftzger_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rice, Lilian, 1889-1938</dcterms:creator>
+</mdRecord>

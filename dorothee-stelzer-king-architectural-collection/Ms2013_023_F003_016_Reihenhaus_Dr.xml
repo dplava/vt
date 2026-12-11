@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F003_016_Reihenhaus_Dr</dcterms:identifier>
+    <dcterms:title>Reinhaus (rowhouses), Germany, 1958. Detail and section (Ms2013-023)</dcterms:title>
+    <dcterms:description>Detail and section drawings of a parapet for the Reihenhaus (rowhouses) project. King completed this project as an architecture student at the Hochschule fur Bildende Kunste (HBK) in Germany.</dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Germany</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>25 in. x 34 in.</dcterms:format>
+    <dcterms:format>63.5 cm x 86.36 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Reihenhaus</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/3j48378k</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder3/tiles/Ms2013_023_F003_016_Reihenhaus_Dr-1/full/185,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

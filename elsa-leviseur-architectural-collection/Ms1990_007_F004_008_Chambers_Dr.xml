@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_007_F004_008_Chambers_Dr</dcterms:identifier>
+    <dcterms:title>Chambers residence addition, Sherman Oaks, California, October 31, 1980. Sections and floor plan (Ms1990-007)</dcterms:title>
+    <dcterms:description>Architectural drawing expressed as sections and a floor plan for the addition of a patio to the Chambers Residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>10/31/1980</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Elsa Leviseur Architectural Collection, 1950-1990 (Ms1990-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f2a7bfd8</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_007_Leviseur/tiles/Ms1990_007_F004_008_Chambers_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Leviseur, Elsa</dcterms:creator>
+</mdRecord>

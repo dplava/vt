@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_F003_004_Poster_Dr</dcterms:identifier>
+    <dcterms:title>Tuesday Evening Lecture Series, Washington University, Seattle, Washington, 1977. Poster (Ms1995-007)</dcterms:title>
+    <dcterms:description>Poster advertising the Fall 1977 Tuesday Evening Lecture Series at Washington University School of Architecture. Piomelli was a scheduled speaker for the series.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Posters</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>23 in. x 34 in.|58.42 cm x 86.36 cm</dcterms:format>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f98145f2</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Folder3/tiles/Ms1995_007_F003_004_Poster_Dr-1/full/168,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

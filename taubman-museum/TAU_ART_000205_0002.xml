@@ -16,7 +16,7 @@
     <dcterms:medium>engraving</dcterms:medium>
     <dcterms:format>image/tiff</dcterms:format>
     <dcterms:isPartOf>Taubman Museum of Art</dcterms:isPartOf>
-    <dcterms:rights>&lt;a href=&quot;http://rightsstatements.org/page/InC-EDU/1.0/?language=en&quot;&gt;http://rightsstatements.org/vocab/InC-EDU/1.0/&lt;/a&gt;</dcterms:rights>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
     <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
     <edm:isShownAt>https://digital.lib.vt.edu/archive/b3d6e5c9</edm:isShownAt>
     <edm:preview>https://img.cloud.lib.vt.edu/federated/TAU_ART/tiles/TAU_ART_000205_0002-1/full/177,/0/default.jpg</edm:preview>

@@ -1,0 +1,17 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B005_F014_001_Portfolio_Ph</dcterms:identifier>
+    <dcterms:title>Photographs of Laleyan&apos;s work for other firms (1 of 2), 1967 - 1968 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Photo album: photographs of buildings Laleyan worked on early in her U.S.-based career; this album features some of her work for the firm of Richard and Dion Neutra, Architects and Associates; photography credits include Julius Shulman, responsible for one photo of the Orange County Courthouse and two photos of the Northridge Medical Arts Building, and Jordan Lagman, responsible for all other photos; projects herein documented include the Corona Avenue School (1967), the Gemological Institute addition (1968), the Orange County Courthouse (1968), the Tower of Hope/Garden Grove (1967), and Northridge Medical Arts Building (1968).</dcterms:description>
+    <dcterms:isPartOf>Ms2013-090, Box 5, Folder 14</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6ebf2d19</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B005_F014_001_Portfolio_Ph-1/full/198,/0/default.jpg</edm:preview>
+</mdRecord>

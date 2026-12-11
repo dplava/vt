@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F008_016_Davis_Dr</dcterms:identifier>
+    <dcterms:title>Davis residence, Solana Beach, California, 1938. Elevations and section (Ms1990-057)</dcterms:title>
+    <dcterms:description>Sheet 3 of the Solana, California residence for Mr. and Mrs. Charles Davis. Includes elevations (north/south/east/west) and section A-A.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Solana Beach, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:format>20 in. x 36 in.</dcterms:format>
+    <dcterms:format>50.8 cm x 91.44 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 8</dcterms:isPartOf>
+    <dcterms:isPartOf>Davis residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/w5389n7p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder8/tiles/Ms1990_057_F008_016_Davis_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

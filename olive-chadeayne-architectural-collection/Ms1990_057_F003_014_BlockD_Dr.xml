@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F003_014_BlockD_Dr</dcterms:identifier>
+    <dcterms:title>First unit of residences, Block D, Rancho Santa Fe, California, July 11, 1926. Plot plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Plot plan for the first unit of residences, Block D, in Rancho Santa Fe, California; sheet 1.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>21 in. x 35 in.</dcterms:format>
+    <dcterms:format>53.34 cm x 88.9 cm</dcterms:format>
+    <dcterms:format>Scale: 1/8 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Rancho Santa Fe, Block D</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/cq054g33</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder3/tiles/Ms1990_057_F003_014_BlockD_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

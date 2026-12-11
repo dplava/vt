@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_F001_Winthrop_Dr_030</dcterms:identifier>
+    <dcterms:title>Winthrop College renovations, Rock Hill, South Carolina, January 30, 1970. Sections, elevation, and details (Ms2005-002)</dcterms:title>
+    <dcterms:description>Revised plan, cross section, elevation, and details for student lockers at Winthrop College.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Rock Hill, South Carolina</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>15 in. x 17.5 in.</dcterms:format>
+    <dcterms:format>38 cm x 44.5 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Folder 1</dcterms:isPartOf>
+    <dcterms:isPartOf>Winthrop College Campus</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/hj86qd74</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Folder1/tiles/Ms2005_002_F001_Winthrop_Dr_030-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Treder, Paula</dcterms:creator>
+</mdRecord>

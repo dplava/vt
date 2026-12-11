@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B004_002_TotemCouncil_Dr</dcterms:identifier>
+    <dcterms:title>Needlepoint design for pillow, “Totem Council” design for Girl Scouts, April 4, 1971 (Ms1998-022)</dcterms:title>
+    <dcterms:description>Pen-and-ink drawing for a needlepoint pillow design for the Girl Scouts of America.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>14.75 in. x 18 in.</dcterms:format>
+    <dcterms:format>37.465 cm x 45.72 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 4</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/kc880b2h</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box4/tiles/Ms1998_022_B004_002_TotemCouncil_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

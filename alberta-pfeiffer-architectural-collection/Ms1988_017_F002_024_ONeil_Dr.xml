@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F002_024_ONeil_Dr</dcterms:identifier>
+    <dcterms:title>O&apos;Neil residence, Hadlyme, Connecticut, 1934. Elevations and details (Ms1988-017)</dcterms:title>
+    <dcterms:description>Elevation drawings showing south elevation, door elevation, and dining room corner cupboard detail for a residence for Mr. and Mrs. Henry O&apos;Neil; job no. 6.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:spatial>Hadlyme, Connecticut</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>18 in. x 24 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 60.96 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>O&apos;Neil Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/4v68j343</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder2/tiles/Ms1988_017_F002_024_ONeil_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Pfeiffer, Alberta, 1899-1994</dcterms:creator>
+</mdRecord>

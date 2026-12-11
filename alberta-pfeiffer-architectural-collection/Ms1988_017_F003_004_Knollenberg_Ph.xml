@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F003_004_Knollenberg_Ph</dcterms:identifier>
+    <dcterms:title>Knollenberg residence, Chester, Connecticut, n.d. Photograph (Ms1988-017)</dcterms:title>
+    <dcterms:description>Photograph of a house and yard with caption noting &quot;house done for Dr. and Mrs. Philip Owen, Chester Conn., 1938, later home of Mary Knollenberg.&quot; Photograph by Robert W. Tebbs. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:spatial>Chester, Connecticut</dcterms:spatial>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:format>14.5 in. x 19.5 in.</dcterms:format>
+    <dcterms:format>36.83 cm x 49.53</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Owen Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/km04253z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder3/tiles/Ms1988_017_F003_004_Knollenberg_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Tebbs, Robert W.</dcterms:creator>
+</mdRecord>

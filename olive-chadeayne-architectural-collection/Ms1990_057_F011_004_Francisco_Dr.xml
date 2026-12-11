@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F011_004_Francisco_Dr</dcterms:identifier>
+    <dcterms:title>Rancho Santa Fe store remodeling, Rancho Santa Fe, California, October 26, 1938. Presentation floor plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Presentation floor plan for the remodeling of a Rancho Santa Fe store for Mr. R.C. Francisco; sheet 1.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:format>22.5 in. x 30.5 in.</dcterms:format>
+    <dcterms:format>57.15 cm x 77.47 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 11</dcterms:isPartOf>
+    <dcterms:isPartOf>Remodeling of Rancho Santa Fe Store</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8d203x2t</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder11/tiles/Ms1990_057_F011_004_Francisco_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

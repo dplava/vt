@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_F005_Per_Art_007</dcterms:identifier>
+    <dcterms:title>[Abstract shapes], n.d. Pastel (Ms1994-016)</dcterms:title>
+    <dcterms:description>Pastel drawing of various colored shapes with a handwritten note on the back of the page.</dcterms:description>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Pastels (Visual works)</dcterms:medium>
+    <dcterms:format>20 in. x 30 in.</dcterms:format>
+    <dcterms:format>50.8 cm x 76.2 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Folder 5</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rk56q658</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Folder5/tiles/Ms1994_016_F005_Per_Art_007-1/full/167,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

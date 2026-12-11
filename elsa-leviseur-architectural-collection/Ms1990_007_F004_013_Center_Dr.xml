@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_007_F004_013_Center_Dr</dcterms:identifier>
+    <dcterms:title>Center residence landscaping, April 20, 1984. Plans and details (Ms1990-007)</dcterms:title>
+    <dcterms:description>Plans and details showing plant locations and trellis for a landscaping project including a spring trellis for the Center residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>4/20/1984</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>23.5 in. x 33.5 in.</dcterms:format>
+    <dcterms:format>59.69 cm x 85.09 cm</dcterms:format>
+    <dcterms:isPartOf>Elsa Leviseur Architectural Collection, 1950-1990 (Ms1990-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d07eaa1e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_007_Leviseur/tiles/Ms1990_007_F004_013_Center_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Leviseur, Elsa</dcterms:creator>
+</mdRecord>

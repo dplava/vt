@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_B001_F026_001_CoopersTown_Ms</dcterms:identifier>
+    <dcterms:title>Library and Administrative Building, Coopers Town High School, Abaco, Bahamas, 1983. Document (Ms2013-023)</dcterms:title>
+    <dcterms:description>Description of the Library and Administrative Building project for Coopers Town high school in Abaco, Bahamas. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:spatial>Abaco, Bahamas</dcterms:spatial>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Box 1, Folders 26</dcterms:isPartOf>
+    <dcterms:isPartOf>Coopers Town High School</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6609v673</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Box1/Ms2013_023_B1_Folder26/tiles/Ms2013_023_B001_F026_001_CoopersTown_Ms-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

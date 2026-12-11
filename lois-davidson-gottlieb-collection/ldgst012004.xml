@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst012004</dcterms:identifier>
+    <dcterms:title>Wilhelmie residence remodeling, Rancho Santa Fe, California, 1975. Floor plans and elevations (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as floor plans and elevations for proposed remodeling to the Wilhelmie residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1975</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 35 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 88.9 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Folder 5</dcterms:isPartOf>
+    <dcterms:isPartOf>Wilhelmie Residence Remodeling</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/r168c56j</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder5/tiles/ldgst012004-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

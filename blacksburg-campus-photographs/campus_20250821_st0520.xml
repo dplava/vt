@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20250821_st0520</dcterms:identifier>
+    <dcterms:title>Local stone on the World War Memorial Chapel</dcterms:title>
+    <dcterms:description>The War Memorial was constructed 1951 to 1960. The lower part is a chapel. The upper part is the Memorial Court with pylons of Indiana limestone. The chapel walls were built in part with local stone and other materials from Virginia Tech&apos;s first stone building, &quot;Rock House&quot; of 1877.  The rest of the stone was newly quarried.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2025-08-21 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/753bb09e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20250821_st0520-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Steven Tatum (photographer)</dcterms:creator>
+</mdRecord>

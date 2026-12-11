@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B002_F021_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Papers for l&apos;Union Internationale des Femmes Architects (International Association of Women Architects) newsletter and exhibition &quot;On the History of Women Architects and Designers in the Twentieth Century,&quot; July 10, 1985-January 6, 1986. Newsletters (Ms1998-022)</dcterms:title>
+    <dcterms:description>Newsletter, enclosure soliciting contributions of information from members concerning the history of women architects and designers in the 20th Century, and responses.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Newsletters</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 2, Folder 21</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/s223nt8z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box2/Ms1998_022_B2_Folder21/tiles/Ms1998_022_B002_F021_001_Pro_Ms-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

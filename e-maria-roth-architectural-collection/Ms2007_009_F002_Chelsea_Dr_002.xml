@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F002_Chelsea_Dr_002</dcterms:identifier>
+    <dcterms:title>Chelsea redevelopment project, Marine Trade High School, New York, New York, May 1956. Elevations and details (Ms2007-009)</dcterms:title>
+    <dcterms:description>Elevation and detail drawings of Marine Trade High School.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>New York, New York</dcterms:spatial>
+    <dcterms:medium>Stats (copies)</dcterms:medium>
+    <dcterms:format>15 in. x 20 in.</dcterms:format>
+    <dcterms:format>38 cm x 51 cm</dcterms:format>
+    <dcterms:format>Scale: 1/16 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Chelsea Redevelopment Project</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/wn774q6s</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder2/tiles/Ms2007_009_F002_Chelsea_Dr_002-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

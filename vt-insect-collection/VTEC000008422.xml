@@ -14,6 +14,7 @@
     <dcterms:type>still image</dcterms:type>
     <dcterms:format>model/x3d</dcterms:format>
     <dcterms:isPartOf>Virginia Polytechnic Institute and State University Insect Collection</dcterms:isPartOf>
+    <dcterms:rights>http://creativecommons.org/publicdomain/zero/1.0/</dcterms:rights>
     <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
     <edm:isShownAt>https://digital.lib.vt.edu/archive/b496de2e</edm:isShownAt>
 </mdRecord>

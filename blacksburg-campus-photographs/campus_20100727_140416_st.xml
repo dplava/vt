@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20100727_140416_st</dcterms:identifier>
+    <dcterms:title>Felling the Henderson Lawn Sycamore</dcterms:title>
+    <dcterms:description>Workman in the felling crew. The old sycamore tree germinated around 1870 and was felled on July 27, 2010.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2010-07-27 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/66b29e04</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20100727_140416_st-1/full/188,/0/default.jpg</edm:preview>
+    <dcterms:creator>Steven Tatum (photographer)</dcterms:creator>
+</mdRecord>

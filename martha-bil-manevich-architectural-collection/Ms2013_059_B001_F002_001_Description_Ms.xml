@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_059_B001_F002_001_Description_Ms</dcterms:identifier>
+    <dcterms:title>Project descriptions written by Martha Bil Manevich, August 15, 2012. Document (Ms2013-059)</dcterms:title>
+    <dcterms:description>Descriptions of three projects in the Manevich collection, including a community hospital, a high school for 1000 students, and an urban center for mixed commercial and residential use.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>8/15/2012</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Martha Bil Manevich Architectural Collection, 1963-2012 (Bulk 1963-1965) (Ms2013-059)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8a211264</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_059_Manevich/Ms2013_059_Box1/tiles/Ms2013_059_B001_F002_001_Description_Ms-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>Manevich, Martha Bil</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F028_005_Chadeayne_Dr</dcterms:identifier>
+    <dcterms:title>Chadeayne signage, n.d. (Ms1990-057)</dcterms:title>
+    <dcterms:description>Signage for Olive Chadeayne stating A.I.A. certification and home address in Sherman Oaks, California.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:spatial>Sherman Oaks, California</dcterms:spatial>
+    <dcterms:medium>Blueprints</dcterms:medium>
+    <dcterms:format>18.5 in. x 24 in.</dcterms:format>
+    <dcterms:format>46.99 cm x 60.96 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 28</dcterms:isPartOf>
+    <dcterms:isPartOf>Chadeayne signage</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/dv190g15</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder28/tiles/Ms1990_057_F028_005_Chadeayne_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

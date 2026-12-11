@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F003_012_MtCarmel_Dr</dcterms:identifier>
+    <dcterms:title>Shrine of Our Lady of Mt. Carmel, Hamilton, Massachusetts, March, 30 1952. Detail, plan, and sections (Ms1992-028)</dcterms:title>
+    <dcterms:description>Site plan, elevations, cross sections, notes, and detail of the anchoring for a cantilever stone. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Hamilton, Massachusetts</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Charcoal</dcterms:medium>
+    <dcterms:format>16.5 in. x 30 in.</dcterms:format>
+    <dcterms:format>30.48 cm x 40.64 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Shrine of Our Lady of Mt. Carmel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/9q01vs90</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder3/tiles/Ms1992_028_F003_012_MtCarmel_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

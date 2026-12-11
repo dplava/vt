@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_F003_PhotoStudio_Dr_057</dcterms:identifier>
+    <dcterms:title>Photographer&apos;s studio and living quarters for Rock McGee, Rock Hill, South Carolina, March 6, 1969. Section (Ms2005-002)</dcterms:title>
+    <dcterms:description>Revisions to typical wall sections for a photographer&apos;s studio and living quarters for Rock McGee.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Rock Hill, South Carolina</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>18 in. x 24 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 60.69 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Photographer&apos;s Studio and Living Quarters</dcterms:isPartOf>
+    <dcterms:isPartOf>City of Rock Hill</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/41144q92</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Folder3/tiles/Ms2005_002_F003_PhotoStudio_Dr_057-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Treder, Paula</dcterms:creator>
+</mdRecord>

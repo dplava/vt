@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B002_F017_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Profiles and other papers related to the promotion of women in the architectural field, August 27, 1979-1991. Articles (Ms1998-022)</dcterms:title>
+    <dcterms:description>American Institute of Architects (AIA) firm profile (includes Clayton Young &amp; Associates, established by Jean and her husband Clayton), descriptive overview of exhibition titled &quot;The Humanization of the Urban Environment of Seattle,&quot; letter to Young from Mary Nathan, a profile Nathan wrote about Young in the months leading up to the 1979 Seattle meeting of the UIFA (l&apos;Union Internationale des Femmes Architects), and communications soliciting participation in a video project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Newsletters</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 2, Folder 17</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/m0651j9t</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box2/Ms1998_022_B2_Folder17/tiles/Ms1998_022_B002_F017_001_Pro_Ms-1/full/146,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

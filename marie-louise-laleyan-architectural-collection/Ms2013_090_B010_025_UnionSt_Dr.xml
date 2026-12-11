@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B010_025_UnionSt_Dr</dcterms:identifier>
+    <dcterms:title>Proposed floor plans - scheme A, Union Street Shops, November 3, 1981 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Three photocopied sketches of proposed layout scheme for ground and mezzanine levels, and section; drawings labeled 1A through 3A (Job ID: LAZ81)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>11/3/1981</dcterms:date>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 10</dcterms:isPartOf>
+    <dcterms:isPartOf>Union Street Shops</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/70d4c838</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B010_025_UnionSt_Dr-1/full/155,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

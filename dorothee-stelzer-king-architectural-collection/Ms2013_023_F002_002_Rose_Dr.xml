@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F002_002_Rose_Dr</dcterms:identifier>
+    <dcterms:title>Rose Island cottage, Rose Island, Bahamas, August 1988. Elevations (Ms2013-023)</dcterms:title>
+    <dcterms:description>Presentation drawing showing north and west elevations for the Rose Island cottage and a handcolored version of the same drawing.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:spatial>Rose Island, Bahamas</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:format>11 in. x 17 in.</dcterms:format>
+    <dcterms:format>27.94 cm x 43.18 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Rose Island Cottage</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rn493h91</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder2/tiles/Ms2013_023_F002_002_Rose_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

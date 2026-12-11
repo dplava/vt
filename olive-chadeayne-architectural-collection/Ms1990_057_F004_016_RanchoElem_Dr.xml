@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F004_016_RanchoElem_Dr</dcterms:identifier>
+    <dcterms:title>Elementary school for the Rancho Santa Fe School District, Rancho Santa Fe, California, August 21, 1931. Elevations and details (Ms1990-057)</dcterms:title>
+    <dcterms:description>South elevation and roof detail drawings for the elementary school for the Rancho Santa Fe School District; sheet 4.  </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:spatial>Rancho Santa Fe, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>26.5 in. x 34 in.</dcterms:format>
+    <dcterms:format>67.31 cm x 86.36 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 4</dcterms:isPartOf>
+    <dcterms:isPartOf>Rancho Santa Fe Elementary School</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rt19p752</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder4/tiles/Ms1990_057_F004_016_RanchoElem_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rice, Lilian, 1889-1938</dcterms:creator>
+</mdRecord>

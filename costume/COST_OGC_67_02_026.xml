@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>COST_OGC_67_02_026</dcterms:identifier>
+    <dcterms:title>Maroon Velour hat.</dcterms:title>
+    <dcterms:description>Maroon velour pillbox styled hat. The front has self trim. Made in Austria and purchased at smarwear irving sacks in Roanoke. The designer was Christian Dior.</dcterms:description>
+    <dcterms:description>Function: day wear</dcterms:description>
+    <dcterms:description>ICOM type: Women&apos;s Accessories: Headdress/ hats</dcterms:description>
+    <dcterms:description>Gender: womenswear&quot;},{&quot;S&quot;:&quot;Work Type: hat</dcterms:description>
+    <dcterms:description>Label: Christian Dior</dcterms:description>
+    <dcterms:subject>Accessories</dcterms:subject>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:spatial>United States</dcterms:spatial>
+    <dcterms:medium>hat</dcterms:medium>
+    <dcterms:format>image/jpg</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Historic Costume and Textile Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Oris Glisson Historic Costume and Textile Collection</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/69aa5103</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/COST_OGC/tiles/COST_OGC_67_02_026-1/full/250,/0/default.jpg</edm:preview>
+</mdRecord>

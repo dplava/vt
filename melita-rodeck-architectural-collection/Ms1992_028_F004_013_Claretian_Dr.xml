@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F004_013_Claretian_Dr</dcterms:identifier>
+    <dcterms:title>Altar, proposed modernization of Claretian Chapel, 1967-1968. Elevations and plan (Ms1992-028)</dcterms:title>
+    <dcterms:description>Elevation and plan for a marble altar.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>10 in. x 10.5 in.</dcterms:format>
+    <dcterms:format>25.4 x 26.67 cm</dcterms:format>
+    <dcterms:format>Scale: 1 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028, Folder 4</dcterms:isPartOf>
+    <dcterms:isPartOf>Claretian Chapel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rw19p32p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder4/tiles/Ms1992_028_F004_013_Claretian_Dr-1/full/222,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

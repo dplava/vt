@@ -1,0 +1,31 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2008_089_B003_003_Olive_Dr</dcterms:identifier>
+    <dcterms:title>Olive Street Apartments, Phase I, San Luis Obispo, California, 1961-1962. Architectural drawings (Ms2008-089)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as specifications, floor plans, site plans, foundation plan, details, interior and exterior elevations, and a planting plan for the Olive Street Apartments Phase One project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>San Luis Obispo, California</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2008-089</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2008-089, Box 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Olive Street Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0v495c8z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2008_089_Alexander/Ms2008_089_Box3/tiles/Ms2008_089_B003_003_Olive_Dr-1/full/196,/0/default.jpg</edm:preview>
+    <dcterms:creator>Alexander, Dorothy Baxter</dcterms:creator>
+</mdRecord>

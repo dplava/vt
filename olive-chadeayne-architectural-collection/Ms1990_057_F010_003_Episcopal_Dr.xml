@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F010_003_Episcopal_Dr</dcterms:identifier>
+    <dcterms:title>Proposed Episcopal Church, Del Mar, California, July 22, 1938. Floor plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Floor plan for &quot;Unit #2&quot; of a proposed Episcopal Church in Del Mar, California; St. Peter&apos;s Church is written at the bottom of the page.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Del Mar, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>9 in. x 10 in.</dcterms:format>
+    <dcterms:format>22.86 cm x 25.4 mescal: 1/16 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 10</dcterms:isPartOf>
+    <dcterms:isPartOf>Proposed Episcopal Church</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/sb24c029</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder10/tiles/Ms1990_057_F010_003_Episcopal_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

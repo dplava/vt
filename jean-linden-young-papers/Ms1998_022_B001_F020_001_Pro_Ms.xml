@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B001_F020_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Documents related to UIFA (International Association of Women Architects), June 21, 1969-October 6, 1979 (Ms1998-022)</dcterms:title>
+    <dcterms:description>Article clippings, newsletters, ephemera, and a photograph relating to Jean Young’s position as coordinator and planning as a member of the UIFA steering committee, specifically for the UIFA conference hosted in Seattle, Washington in 1979.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Articles</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:type>Newsletters</dcterms:type>
+    <dcterms:type>Ephemera</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>Photographic dimensions: 6.5 in. x 8.5 in.</dcterms:format>
+    <dcterms:format> 16.51 cm x 21.59 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 1, Folder 20</dcterms:isPartOf>
+    <dcterms:isPartOf>International Union of Women Architects</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rh35272p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box1/Ms1998_022_B1_Folder20/tiles/Ms1998_022_B001_F020_001_Pro_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

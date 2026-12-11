@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B002_F020_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>7th meeting of l&apos;Union Internationale des Femmes Architects (International Association of Women Architects), Berlin, Germany, May 15, 1984-October 14, 1984. Documents and correspondence (Ms1998-022)</dcterms:title>
+    <dcterms:description>Correspondence, programs, and brochure for the 7th meeting of the UIFA (l&apos;Union Internationale des Femmes Architects) in Berlin.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:spatial>Berlin, Germany</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 2, Folder 20</dcterms:isPartOf>
+    <dcterms:isPartOf>International Union of Women Architects</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/kj052v6z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box2/Ms1998_022_B2_Folder20/tiles/Ms1998_022_B002_F020_001_Pro_Ms-1/full/173,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

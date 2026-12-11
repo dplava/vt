@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B012_001_Bloomfield_Dr</dcterms:identifier>
+    <dcterms:title>Design sketches with proposed revisions, Bloomfield Residence, September 18, 1979 - May 21, 1980 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Nine sketches: kitchen studies, entryway floor plan, exterior elevation, interior elevations (Job ID: DB-102-79)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1979-1980</dcterms:date>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail studies</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-090, Box 12</dcterms:isPartOf>
+    <dcterms:isPartOf>Bloomfield Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/eab78f15</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B012_001_Bloomfield_Dr-1/full/208,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

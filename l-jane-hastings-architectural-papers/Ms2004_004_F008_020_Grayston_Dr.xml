@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_F008_020_Grayston_Dr</dcterms:identifier>
+    <dcterms:title>Grayston condominium, Seattle, Washington, 1998. Floor plans, sections, and elevations (Ms2004-004)</dcterms:title>
+    <dcterms:description>Architectural drawing showing a floor plan, loft plan, sections, and elevations for proposed alterations to the Grayston condominium.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1998</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>L. Jane Hastings Architectural Papers, 1951-1998 (Ms2004-004)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f96a2836</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_F008_020_Grayston_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

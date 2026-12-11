@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F015_Haddonfield_Dr_004</dcterms:identifier>
+    <dcterms:title>Design development: Haddonfield Commons, May 1975. Elevation and details (Ms2007-009)
+</dcterms:title>
+    <dcterms:description>Elevation and details for development of Haddonfield Commons, completed during intermediate Landscape Architecture class at Cook College, Rutgers University.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>18 in. x 40 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 101 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 15</dcterms:isPartOf>
+    <dcterms:isPartOf>Haddonfield Commons</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/9h39kf2h</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder15/tiles/Ms2007_009_F015_Haddonfield_Dr_004-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

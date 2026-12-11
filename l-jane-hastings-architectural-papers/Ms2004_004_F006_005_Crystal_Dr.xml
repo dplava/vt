@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_F006_005_Crystal_Dr</dcterms:identifier>
+    <dcterms:title>Crystal residence remodeling, Mercer Island, Washington, 1960. Sections, floor plans, details, and elevations (Ms2004-004)</dcterms:title>
+    <dcterms:description>Architectural drawings showing sections, floor plans, details, and elevations for the Crystal residence remodeling project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1960</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.|60.96 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>L. Jane Hastings Architectural Papers, 1951-1998 (Ms2004-004)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f197f6f7</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_F006_005_Crystal_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

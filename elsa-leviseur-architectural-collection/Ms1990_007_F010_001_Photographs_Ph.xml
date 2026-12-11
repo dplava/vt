@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_007_F010_001_Photographs_Ph</dcterms:identifier>
+    <dcterms:title>Art training center, O&apos;Neill residence, and other unidentified photographic documentation, n.d. Photographs (Ms1990-007)</dcterms:title>
+    <dcterms:description>Photographs of architectural drawings showing site plans and elevations for an art training center, a portrait of an unidentified subject, the O&apos;Neill residence, and a photo postcard of the Fleishmanns.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>n.d.</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:isPartOf>Elsa Leviseur Architectural Collection, 1950-1990 (Ms1990-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/68746241</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_007_Leviseur/tiles/Ms1990_007_F010_001_Photographs_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Leviseur, Elsa</dcterms:creator>
+</mdRecord>

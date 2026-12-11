@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus20260412_0023</dcterms:identifier>
+    <dcterms:title>Torgersen Bridge</dcterms:title>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2026-04-12 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/299201e9</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus20260412_0023-1/full/222,/0/default.jpg</edm:preview>
+    <dcterms:creator>Eden Kim (photographer)</dcterms:creator>
+</mdRecord>

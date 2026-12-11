@@ -1,0 +1,19 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B005_F008_001_CHFA_Ms</dcterms:identifier>
+    <dcterms:title>Physical needs assessment, The Surf Apartments, March 27, 2003 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Part of a series of projects for the California Housing Finance Agency for which Laleyan performed inspection services, but not architectural services; assessment and supporting documentation, including photographs (inkjet prints) and site evaluation (Job ID: CHFA 03-001-N)</dcterms:description>
+    <dcterms:isPartOf>Ms2013-090, Box 5, Folder 8</dcterms:isPartOf>
+    <dcterms:isPartOf>California Housing Finance Agency</dcterms:isPartOf>
+    <dcterms:isPartOf>The Surf Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8ceca8d9</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B005_F008_001_CHFA_Ms-1/full/193,/0/default.jpg</edm:preview>
+</mdRecord>

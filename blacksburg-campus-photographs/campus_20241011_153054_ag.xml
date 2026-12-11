@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20241011_153054_ag</dcterms:identifier>
+    <dcterms:title>Shaded Seating</dcterms:title>
+    <dcterms:description>This photo shows a quiet outdoor area near the HokieShop University Bookstore The scene includes a tall lamppost, a large tree providing shade, and a mix of natural and built features. The building wall is made of Hokie Stone with a concrete base, and board-formed concrete is used for the retaining walls and steps. Concrete benches offer a place to sit, and the ground is covered with mulch and scattered leaves. The trees create filtered sunlight, giving the space a cool and shaded feel.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2024-10-11 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/248e197a</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20241011_153054_ag-1/full/167,/0/default.jpg</edm:preview>
+    <dcterms:creator>Andrea Mei Gaoat (photographer)</dcterms:creator>
+</mdRecord>

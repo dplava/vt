@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F002_009_King_Dr</dcterms:identifier>
+    <dcterms:title>Renovations to the King residence, New York, New York, 1971. Section (Ms2013-023)</dcterms:title>
+    <dcterms:description>Presentation drawing showing a longitudinal section for the renovation of the King townhouse.</dcterms:description>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>New York, New York</dcterms:spatial>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>12 in. x 32 in.</dcterms:format>
+    <dcterms:format>30.48 cm x 81.28 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>King Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/4m79fm8r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder2/tiles/Ms2013_023_F002_009_King_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

@@ -18,6 +18,7 @@
     <dcterms:spatial>Frederick, Virginia, United States</dcterms:spatial>
     <dcterms:format>model/x3d</dcterms:format>
     <dcterms:isPartOf>Virginia Polytechnic Institute and State University Insect Collection</dcterms:isPartOf>
+    <dcterms:rights>http://creativecommons.org/publicdomain/zero/1.0/</dcterms:rights>
     <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
     <edm:isShownAt>https://digital.lib.vt.edu/archive/d13ac602</edm:isShownAt>
 </mdRecord>

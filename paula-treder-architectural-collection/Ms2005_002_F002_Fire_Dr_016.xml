@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_F002_Fire_Dr_016</dcterms:identifier>
+    <dcterms:title>Fire Station No. 3, Rock Hill, South Carolina, June 1, 1970. Map  (Ms2005-002)</dcterms:title>
+    <dcterms:description>Map showing the proposed fire station property on Mt. Gallant Road for Fire Station No. 3.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Maps</dcterms:type>
+    <dcterms:spatial>Rock Hill, South Carolina</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>14.5 in. x 15.5 in.</dcterms:format>
+    <dcterms:format>36.83 cm x 39.37 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Fire Station, City of Rock Hill</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/r6642m47</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Folder2/tiles/Ms2005_002_F002_Fire_Dr_016-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Joyner, A.N.</dcterms:creator>
+</mdRecord>

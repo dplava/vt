@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F003_001_LeeLetter_Ms</dcterms:identifier>
+    <dcterms:title>Letter from Clarence D. Lee regarding estimates for work on the O&apos;Neil residence, c. 1935 (Ms1988-017)</dcterms:title>
+    <dcterms:description>Letter from contractor Clarence D. Lee providing detailed estimates for work on a residence for Mr. and Mrs. Henry O&apos;Neil. An envelope with a sketch of a gated outdoor space and two pages of clippings from the Sears, Roebuck, and Co. catalog are included.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>O&apos;Neil Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/jh45j25f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder3/tiles/Ms1988_017_F003_001_LeeLetter_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Pfeiffer, Alberta, 1899-1994</dcterms:creator>
+</mdRecord>

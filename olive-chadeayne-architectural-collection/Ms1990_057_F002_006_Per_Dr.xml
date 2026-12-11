@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F002_006_Per_Dr</dcterms:identifier>
+    <dcterms:title>Private chapel, c. 1925. Floor plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Drawing of a chapel showing interior floor plan and exterior pathways; work was completed by Chadeayne while a student at the University of California, Berkeley.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Berkeley, California</dcterms:spatial>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>11 in. x 14.5 in.</dcterms:format>
+    <dcterms:format>27.94 cm x 36.83 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Student works</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/gg29pm16</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder2/tiles/Ms1990_057_F002_006_Per_Dr-1/full/190,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

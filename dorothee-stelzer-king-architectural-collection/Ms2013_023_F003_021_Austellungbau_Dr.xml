@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F003_021_Austellungbau_Dr</dcterms:identifier>
+    <dcterms:title>Austellungbau Variabel-Tranportabel (exhibition hall flexible-transportable), Germany, 1962. Floor plan (Ms2013-023)</dcterms:title>
+    <dcterms:description>Floor plan for the Austellungbau Variabel-Tranportabel (exhibition hall) project. King completed this project as an architecture student at the Hochschule fur Bildende Kunste (HBK) in Germany.</dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Germany</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>25 in. x 35.5 in.</dcterms:format>
+    <dcterms:format>63.5 cm x 90.17 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Austellungbau Variabel-Tranportabel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7d59hn6f</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder3/tiles/Ms2013_023_F003_021_Austellungbau_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

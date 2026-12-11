@@ -1,0 +1,21 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_025_Per_Awd_B001_F001_007</dcterms:identifier>
+    <dcterms:title>Letter and certificate from the National Association of Women in Construction San Fernando Valley Chapter to Lorraine Rudoff, June 27, 1980. Letter (Ms1990-025)</dcterms:title>
+    <dcterms:description>Letter from the National Association of Women in Construction (NAWIC) San Fernando Valley Chapter thanking Lorraine Rudoff for teaching a blue print reading class. An associated certificate of appreciation is included with the letter.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:isPartOf>Ms1990-025</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1990-025, Box 1, Folder 1</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5z14qv9q</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_025_Rudoff/Ms1990_025_Box1/Ms1990_025_Box1_Folder1/tiles/Ms1990_025_Per_Awd_B001_F001_007-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>National Association of Women in Construction</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1988_017_F003_002_ONeill_Ph</dcterms:identifier>
+    <dcterms:title>House for Mr. and Mrs. O&apos;Neil, Hadlyme, Connecticut, 1935. Photograph (Ms1988-017)</dcterms:title>
+    <dcterms:description>Photograph of a house with a sunken garden in the front yard and tree-lined area in the back; photograph by Robert W. Tebbs. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:spatial>Hadlyme, Connecticut</dcterms:spatial>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:format>10.5 in. x 13 in.</dcterms:format>
+    <dcterms:format>26.67 cm x 33.02</dcterms:format>
+    <dcterms:isPartOf>Ms1988-017</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1988-017, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>O&apos;Neil Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/9112hw6j</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1988_017_Pfeiffer/Ms1988_017_Folder3/tiles/Ms1988_017_F003_002_ONeill_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Tebbs, Robert W.</dcterms:creator>
+</mdRecord>

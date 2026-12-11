@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B003_F001_018_Pro_Ph</dcterms:identifier>
+    <dcterms:title>Jean Linden Young with Her Majesty the Shahbanu (Empress) of Iran at l&apos;Union Internationale des Femmes Architects (International Association of Women Architects) meeting, Ramsar, Iran, October 1976. Photograph (Ms1998-022)</dcterms:title>
+    <dcterms:description>A photograph of Jean Young exchanging something with Farah, Empress, consort of Mohammad Reza Pahlavi, Shah of Iran.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:spatial>Ramsar, Iran</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>8 in. x 10 in.</dcterms:format>
+    <dcterms:format>20.32 cm x 25.4 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 3, Folder 1</dcterms:isPartOf>
+    <dcterms:isPartOf>International Union of Women Architects</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/4m451z3n</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box3/Ms1998_022_B3_Folder1/tiles/Ms1998_022_B003_F001_018_Pro_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

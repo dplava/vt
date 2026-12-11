@@ -1,0 +1,21 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_F005_001_Tauber_Dr</dcterms:identifier>
+    <dcterms:title>Tauber apartment, n.d. Conceptual sketches and plans (Ms1995-007)</dcterms:title>
+    <dcterms:description>Conceptual sketches and drawings expressed as elevations, floor plans, and sections for the Tauber apartment project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Conceptual drawings|Sketches</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/e44fbdb9</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Folder5/tiles/Ms1995_007_F005_001_Tauber_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

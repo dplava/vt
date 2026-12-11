@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B003_F024_001_Southgate_Ms</dcterms:identifier>
+    <dcterms:title>Correspondence with consultants, Southland/Southgate Apartment rehabilitation, January 7, 1991 - August 19, 1993 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Correspondence re irrigation systems, structural calculations, roof plan (Job ID: SSG91)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1991-1993</dcterms:date>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 3, Folder 24</dcterms:isPartOf>
+    <dcterms:isPartOf>Southland/Southgate Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/93e10f5e</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B003_F024_001_Southgate_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

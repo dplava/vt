@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_F006_Per_Art_001</dcterms:identifier>
+    <dcterms:title>[Plantation-style house], n.d. Pastel (Ms1994-016)</dcterms:title>
+    <dcterms:description>Brown pastel sketch of a plantation-style house located between two trees.</dcterms:description>
+    <dcterms:type>Travel sketches</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Pastels (Visual works)</dcterms:medium>
+    <dcterms:format>14.5 in. x 11.5 in.</dcterms:format>
+    <dcterms:format>36.83 cm x 29.21 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Folder 6</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7505tb68</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Folder6/tiles/Ms1994_016_F006_Per_Art_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

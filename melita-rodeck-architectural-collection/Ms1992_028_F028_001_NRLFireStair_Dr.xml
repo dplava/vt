@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F028_001_NRLFireStair_Dr</dcterms:identifier>
+    <dcterms:title>U.S. Naval Research Laboratory, Washington, D.C., October 5, 1959. Floor plans, location plan, section, and electrical riser diagram (Ms1992-028)</dcterms:title>
+    <dcterms:description>Plans for building #1 of the U.S. Naval Research Laboratory stairway and hallway fire protection project showing first, second, third, and penthouse floor plans; patterns of asphalt floor tile and recessed ceiling lights; section and electrical riser diagrams; and location plan.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Reflected ceiling plans</dcterms:type>
+    <dcterms:type>Electrical drawings</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>29.5 in. x 41.5 in.</dcterms:format>
+    <dcterms:format>74.93 cm x 105.41 cm</dcterms:format>
+    <dcterms:format>Scale: 1/4 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Folder 28</dcterms:isPartOf>
+    <dcterms:isPartOf>U.S. Naval Research Laboratory</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/k044bj2g</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder28/tiles/Ms1992_028_F028_001_NRLFireStair_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

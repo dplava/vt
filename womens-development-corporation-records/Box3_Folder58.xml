@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Box3_Folder58</dcterms:identifier>
+    <dcterms:title>List of projects in progress and completed by the Women&apos;s Development Corporation, Providence, Rhode Island, 1998. Documents (Ms2016-012)</dcterms:title>
+    <dcterms:description>A list of properties and projects by the Women&apos;s Development Corporation, including notes about costs, completions, and progress.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1998</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Women’s Development Corporation Records, 1979-2015 (Ms2016-012)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/e188f77c</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2016_012_Womens_Development_Corp/tiles/Box3_Folder58-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Women&apos;s Development Corporation</dcterms:creator>
+</mdRecord>

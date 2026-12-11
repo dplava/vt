@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_F003_005_Capital_Dr</dcterms:identifier>
+    <dcterms:title>Capital Campus garage, February 10, 1988. Elevations, schedule, sections, and detail (Ms2004-004)</dcterms:title>
+    <dcterms:description>Architectural drawings showing elevations, details, schedule, and sections for the Capital Campus garage project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1988-02-10</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>22 in. x 34 in.|63.5 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2004-004</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2004-004, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Capital Campus Garage</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/33366570</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_F003_005_Capital_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

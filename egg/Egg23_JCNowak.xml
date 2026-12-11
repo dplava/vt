@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Egg23_JCNowak</dcterms:identifier>
+    <dcterms:title>Painted Egg by Carol Davis in honor and memory of Jocelyne Couture-Nowak</dcterms:title>
+    <dcterms:description>1 of 32 eggs painted by Carol Davis for the 32 victims of the tragic April 16, 2007 shooting on Virginia Tech&apos;s campus.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Virginia Tech Shootings, Blacksburg, Va., 2007</dcterms:subject>
+    <dcterms:date>2007</dcterms:date>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:medium>handpainted</dcterms:medium>
+    <dcterms:format>model/gltf-binary</dcterms:format>
+    <dcterms:isPartOf>Eggs Painted in Remembrance of the April 16, 2007 Virginia Tech Shootings</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6332b6c8</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2008-020/Egg23_JCNowak/3d/Egg23_JCNowak_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Davis, Carol</dcterms:creator>
+</mdRecord>

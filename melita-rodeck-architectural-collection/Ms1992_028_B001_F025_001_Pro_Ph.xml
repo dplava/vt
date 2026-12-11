@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F025_001_Pro_Ph</dcterms:identifier>
+    <dcterms:title>Proposed modernization of chapel, Claretian House of Studies, January 1967. Elevations, details, and floor plans (Ms1992-028)</dcterms:title>
+    <dcterms:description>Two negative reproductions of line drawings, including elevations, details, and floor plans.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Negatives (photographs)</dcterms:medium>
+    <dcterms:format>8.5 in. x 11.125 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 28.2575 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 25</dcterms:isPartOf>
+    <dcterms:isPartOf>Claretian Chapel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/69448709</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder25/tiles/Ms1992_028_B001_F025_001_Pro_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

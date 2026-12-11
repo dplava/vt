@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2005_002_B001_F007_Library_Ms_001</dcterms:identifier>
+    <dcterms:title>Documents related to Sherman Construction Co. Inc., Fort Mil Public Library, Fort Mill, South Carolina, 1970-1972. Documents (Ms2005-002)</dcterms:title>
+    <dcterms:description>Bidding documents, letters, insurance documents, certificate for payment, and clippings related to Sherman Construction Co. and the Fort Mill Public Library project.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:type>Clippings</dcterms:type>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:spatial>Fort Mill, South Carolina</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:isPartOf>Ms2005-002</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2005-002, Box 1, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>Fort Mill Public Library</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/qt554h1d</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2005_002_Treder/Ms2005_002_Box1/Ms2005_002_B1_Folder7/tiles/Ms2005_002_B001_F007_Library_Ms_001-1/full/195,/0/default.jpg</edm:preview>
+    <dcterms:creator>Treder, Paula</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_088_B002_032_Moran_Dr</dcterms:identifier>
+    <dcterms:title>Moran Residence, n.d. Interior elevations (Ms2013-088)</dcterms:title>
+    <dcterms:description>Kitchen, dining area, living room, wardrobe, lavatory elevations (Project ID: 4591)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Tulare, California</dcterms:spatial>
+    <dcterms:spatial>36.206667, -119.3425</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-088, Box 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Moran Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8z97sn4s</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_088_Cochrane/Ms2013_088_Box2/tiles/Ms2013_088_B002_032_Moran_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Cochrane, Margaret Ann, 1923 - 2012 </dcterms:creator>
+</mdRecord>

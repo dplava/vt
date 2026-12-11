@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F006_007_Burroughs_Dr</dcterms:identifier>
+    <dcterms:title>Burroughs residence, La Jolla, California, January 20, 1938. Elevations and sections (Ms1990-057)</dcterms:title>
+    <dcterms:description>Interior elevations and structural section details for the residence for Mrs. Edna J. Burroughs; sheet 4.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>La Jolla, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>19 in. x 36 in.</dcterms:format>
+    <dcterms:format>48.26 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Burroughs Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/bt25zk7d</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder6/tiles/Ms1990_057_F006_007_Burroughs_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rice, Lilian, 1889-1938</dcterms:creator>
+</mdRecord>

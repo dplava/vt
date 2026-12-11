@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B008_013_PresidioHeights_Dr</dcterms:identifier>
+    <dcterms:title>Progress prints and roof plans, Roof parapet reinforcement, Presdio Heights apartments, February 7, 1994 - March 7, 1994 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Two graphite drawings of roof plans and parapet elevations, two diazo copies of graphite drawings, one large-format drawing of roof plan with general notes; size varies from 18 x 24 in. to 24 x 36 in. (Job ID: LAZ94)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1994</dcterms:date>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-090, Box 8</dcterms:isPartOf>
+    <dcterms:isPartOf>Presidio Heights Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/2ab411cc</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B008_013_PresidioHeights_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

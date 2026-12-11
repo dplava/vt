@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F007_Marble_Dr_002</dcterms:identifier>
+    <dcterms:title>Marble Industry of New York Competition, Celestial Observatory, New York, 1956. Site plan (Ms2007-009)</dcterms:title>
+    <dcterms:description>Site plan for the Marble Industry of New York Competition.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>New York</dcterms:spatial>
+    <dcterms:medium>Stats (copies)</dcterms:medium>
+    <dcterms:format>15 in. x 20 in.</dcterms:format>
+    <dcterms:format>38 cm x 51 cm</dcterms:format>
+    <dcterms:format>Scale: 1 in. = 40 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>Marble Industry of New York Celestial Observatory</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/k547f95p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder7/tiles/Ms2007_009_F007_Marble_Dr_002-1/full/194,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,21 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_B001_F032_001_Costruire_Ms</dcterms:identifier>
+    <dcterms:title>Non Si Studia Si Abita,&quot; Costruire (No. 73), May 1989. Clippings (Ms1995-007)</dcterms:title>
+    <dcterms:description>Article about Piomelli&apos;s work on the Pierson School apartments.</dcterms:description>
+    <dcterms:language>ita</dcterms:language>
+    <dcterms:type>Clippings</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/ca2e6c15</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Box1/tiles/Ms1995_007_B001_F032_001_Costruire_Ms-1/full/187,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

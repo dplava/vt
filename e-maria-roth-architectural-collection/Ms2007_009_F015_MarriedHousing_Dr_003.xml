@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2007_009_F015_MarriedHousing_Dr_003</dcterms:identifier>
+    <dcterms:title>Married student housing, December 12, 1974. Site plan (Ms2007-009)
+</dcterms:title>
+    <dcterms:description>Site plan showing building, road, and planting locations. Completed during Intermediate Landscape Architecture class.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 91.34 cm</dcterms:format>
+    <dcterms:format>Scale: 1 in. = 20 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2007-009</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2007-009, Folder 15</dcterms:isPartOf>
+    <dcterms:isPartOf>Married Student Housing</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rf58sd6v</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2007_009_Roth/Ms2007_009_Folder15/tiles/Ms2007_009_F015_MarriedHousing_Dr_003-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Roth, E. Maria</dcterms:creator>
+</mdRecord>

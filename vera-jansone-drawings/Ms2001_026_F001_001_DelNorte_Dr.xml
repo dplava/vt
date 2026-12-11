@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2001_026_F001_001_DelNorte_Dr</dcterms:identifier>
+    <dcterms:title>Del Norte Medical Center, Crescent City, California, c. 1961. Architectural drawings (Ms2001-026)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as a site plan, roof plan, framing and foundation plans, details, schedules, floor plans, interior and exterior elevations, and sections for the Del Norte Medical Center.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>circa 1961</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>28 in. x 36 in.</dcterms:format>
+    <dcterms:format>71.12 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Vera Jansone Drawings, c. 1940s, 1961-1975 (Ms2001-026)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/544f23f5</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2001_026_Jansone/tiles/Ms2001_026_F001_001_DelNorte_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Jansone, Vera</dcterms:creator>
+</mdRecord>

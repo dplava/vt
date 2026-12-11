@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1998_022_B001_F015_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>Programs and newspaper articles concerning the 15th Northwest Regional Conference of the American Institute of Architects, October 23, 1966-October 31, 1966. Articles and ephemera (Ms1998-022)</dcterms:title>
+    <dcterms:description>Program, brochure, bound report from the 15th Northwest Regional Conference for the American Institute of Architects (AIA), of which Jean was co-chair, clippings of articles, and a brief letter postmarked October 31, 1966.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Ephemera</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:spatial>Seattle, Washington</dcterms:spatial>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1998-022</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1998-022, Box 1, Folder 15</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7508bx29</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1998_022_Young/Ms1998_022_Box1/Ms1998_022_B1_Folder15/tiles/Ms1998_022_B001_F015_001_Pro_Ms-1/full/224,/0/default.jpg</edm:preview>
+    <dcterms:creator>Young, Jean Linden, 1922-1997</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_025_Per_Dr_B001_F003_001</dcterms:identifier>
+    <dcterms:title>Residence for Dr. and Mrs. John McInnes, Tucson, Arizona, July, 21, 1959. Elevations and detail drawings (Ms1990-025)</dcterms:title>
+    <dcterms:description>Two copies of architectural drawings. The first document is a floor plan that shows foundations for the house and carport, as well as a site plan for the property. The second document shows interior elevations of several rooms.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Tucson, Arizona</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>12 in. x 18 in.</dcterms:format>
+    <dcterms:format>30 cm x 45.72 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-025</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1990-025, Box 1, Folder 3</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/db78x480</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_025_Rudoff/Ms1990_025_Box1/Ms1990_025_Box1_Folder3/tiles/Ms1990_025_Per_Dr_B001_F003_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rudoff, Lorraine, 1920-</dcterms:creator>
+</mdRecord>

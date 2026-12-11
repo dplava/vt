@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B011_029_PlazaRamona_Dr</dcterms:identifier>
+    <dcterms:title>Typical bathroom rehabilitation notes, plans and elevations, Plaza and Ramona Apartment rehabilitation, October 1, 1996 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Typical bathroom floor plans, elevations, rehabilitation notes, typical tub detail; sheet labeled as A-9 (Job ID: WBL95)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>10/1/1996</dcterms:date>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 11</dcterms:isPartOf>
+    <dcterms:isPartOf>Plaza and Ramona Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/27ca974a</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B011_029_PlazaRamona_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

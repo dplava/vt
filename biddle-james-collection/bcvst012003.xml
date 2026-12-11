@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>bcvst012003</dcterms:identifier>
+    <dcterms:title>Sarah Biddle to Gertrude G. and James C. Biddle, December 30, 1862</dcterms:title>
+    <dcterms:description>Sarah Biddle to Gertrude G. and James C. Biddle, discussing family news and prayers for their welfare.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>United States--History--Civil War, 1861-1865</dcterms:subject>
+    <dcterms:date>December 30, 1862</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>pencil/ink script on paper</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2024-105, Box 2, Folder 5</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5bd373d7</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2024-105/tiles/bcvst012003-1/full/177,/0/default.jpg</edm:preview>
+</mdRecord>

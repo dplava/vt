@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F012_001_Pro_Dr</dcterms:identifier>
+    <dcterms:title>&quot;Space utilization plans and design criteria for Army guest houses,&quot; April 1968 and c. 1970. Floor plans and specifications (Ms1992-028)</dcterms:title>
+    <dcterms:description>Specifications and floorplans for Army guest houses, created by the Department of the Army, Office of the Chief of Engineers. The folder contains versions from April 1968 and c. 1970s.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Pamphlets</dcterms:type>
+    <dcterms:type>Perspective views (images)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 12</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/f665gh5r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder12/tiles/Ms1992_028_B001_F012_001_Pro_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Department of the Army, Office of the Chief of Engineers</dcterms:creator>
+</mdRecord>

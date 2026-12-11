@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst007004</dcterms:identifier>
+    <dcterms:title>Documentation of various projects, n.d. Photographs (Ms1997-003)</dcterms:title>
+    <dcterms:description>Photographs showing various interior and exterior residential spaces.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>n.d.</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:format>8.5 in. x 11.5 in.</dcterms:format>
+    <dcterms:format>21.59 cm x 29.21 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Box 8</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/m152ws6z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/Box8/Folder4/tiles/ldgst007004-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

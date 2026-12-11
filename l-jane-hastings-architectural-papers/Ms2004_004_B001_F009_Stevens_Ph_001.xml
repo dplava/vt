@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_B001_F009_Stevens_Ph_001</dcterms:identifier>
+    <dcterms:title>Stevens residence, Tacoma, Washington, 1973. Photographs (Ms2004-004)</dcterms:title>
+    <dcterms:description>Photographs showing the interior, exterior, and floor plans of the Stevens residence, which was one of ten residences designed by the Hastings Group that were featured in the &quot;Home of the Month&quot; section of The Seattle Times.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1973</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:isPartOf>L. Jane Hastings Architectural Papers, 1951-1998 (Ms2004-004)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7e67341b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_B001_F009_Stevens_Ph_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

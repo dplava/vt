@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F025_002_Pro_Ph</dcterms:identifier>
+    <dcterms:title>Six-unit apartment building for Milton Weinberg, Wheaton, Maryland, April 1966. Architectural drawings (Ms1992-028)</dcterms:title>
+    <dcterms:description>Site plans, schedules, project notes, zoning codes, floor plans, elevations, sections, and a plumbing diagram for a Maryland apartment building.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Wheaton, Maryland</dcterms:spatial>
+    <dcterms:medium>Stats (copies)</dcterms:medium>
+    <dcterms:format>8 in. x 10 in.</dcterms:format>
+    <dcterms:format>20.32 cm x 25.4 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 25</dcterms:isPartOf>
+    <dcterms:isPartOf>Weinberg 6-unit Apartment Building</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/6d549t8x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder25/tiles/Ms1992_028_B001_F025_002_Pro_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

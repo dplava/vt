@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F013_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>&quot;Construction: Space and planning criteria for U.S. Army service schools,&quot; July 1970. Manual (Ms1992-028)</dcterms:title>
+    <dcterms:description>Technical manual TM 5-843-1 on construction planning, from the Headquarters, Department of the Army. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Handbooks and manuals</dcterms:type>
+    <dcterms:spatial>Washington, D.C.</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 13</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8n46103k</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder13/tiles/Ms1992_028_B001_F013_001_Pro_Ms-1/full/192,/0/default.jpg</edm:preview>
+    <dcterms:creator>Department of the Army</dcterms:creator>
+</mdRecord>

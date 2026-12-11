@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>campus_20241023_180806_ad</dcterms:identifier>
+    <dcterms:title>Leading Up to Holden Hall</dcterms:title>
+    <dcterms:description>This photo captures Holden Hall at Virginia Tech, a striking example of Collegiate Gothic architecture enhanced with contemporary elements. The building features Gently sloped walkways and traditional-style lighting guide movement toward the entrance, all bathed in warm, golden-hour light that emphasizes the building’s texture and the calm, academic atmosphere of the campus.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2024-10-23 (photo date)</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>digital photographs</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Blacksburg Campus Photographs</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d0e8a099</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/campus/tiles/campus_20241023_180806_ad-1/full/167,/0/default.jpg</edm:preview>
+    <dcterms:creator>Andrea Mei Gaoat (photographer)</dcterms:creator>
+</mdRecord>

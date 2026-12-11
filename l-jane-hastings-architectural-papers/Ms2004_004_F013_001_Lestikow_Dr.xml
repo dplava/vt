@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_F013_001_Lestikow_Dr</dcterms:identifier>
+    <dcterms:title>Lestikow residence, Issaquah, Washington, 1962-1963. Plot plan, floor plans, foundation plan, roof plan, sections, elevations, details, heating plan, and schedules (Ms2004-004)</dcterms:title>
+    <dcterms:description>Architectural drawings showing plot plan, floor plans, foundation plan, roof plan, sections, interior and exterior elevations, details, heating layout, specifications, and schedules for a residence for Mr. and Mrs. Ralph Leistikow.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1962-1963</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Mechanical drawings (building systems drawings)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:medium>Graphite|Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>22 in. x 37 in.|55.88 cm x 93.98 cm</dcterms:format>
+    <dcterms:isPartOf>L. Jane Hastings Architectural Papers, 1951-1998 (Ms2004-004)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/fa79d1ca</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_F013_001_Lestikow_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

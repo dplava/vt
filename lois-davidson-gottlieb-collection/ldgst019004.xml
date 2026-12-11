@@ -1,0 +1,29 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst019004</dcterms:identifier>
+    <dcterms:title>Pratt residence, Galesburg, Illinois, c. 1948. Floor plan, elevations, and perspective view  (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as a floor plan, elevations, and perspective view for the Pratt residence, with the architect noted as Frank Lloyd Wright.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>circa 1948</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Galesburg, Illinois</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>18 in. x 23.5 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 59.69 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Folder 12</dcterms:isPartOf>
+    <dcterms:isPartOf>Pratt Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5k82m40t</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder12/tiles/ldgst019004-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

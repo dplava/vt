@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_JBC_147</dcterms:identifier>
+    <dcterms:title>Trinity Alumni Magazine, Summer 1966 Vol. 7 No. 4</dcterms:title>
+    <dcterms:description>The Trinity Alumni Magazine Summer 1966 edition vol. 7 no. 4.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Banks, John F., 1910-1979</dcterms:contributor>
+    <dcterms:contributor>Trinity Alumni Magazine</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>Summer 1966</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Hartford, Hartford, Connecticut, United States</dcterms:spatial>
+    <dcterms:medium>journals (periodicals)</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>John F. Banks Collection [1910-1979]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/7684c31b</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_JBC/tiles/CIDA_JBC_147-1/full/186,/0/default.jpg</edm:preview>
+    <dcterms:creator>Trinity Alumni Magazine</dcterms:creator>
+</mdRecord>

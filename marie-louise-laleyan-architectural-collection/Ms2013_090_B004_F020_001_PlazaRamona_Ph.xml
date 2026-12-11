@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B004_F020_001_PlazaRamona_Ph</dcterms:identifier>
+    <dcterms:title>Pre-construction photographs, Plaza and Ramona Apartment rehabilitation, February 2,1995 - September 29, 1995 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Photos affixed to U.S. letter-size paper - disbound photo album; exterior views of buildings, entrance, alley, fire escape, roof; interior views, units, hallways, basement, demolition; photo size varies (Job ID: WBL95)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1995</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 4, Folder 20</dcterms:isPartOf>
+    <dcterms:isPartOf>Plaza and Ramona Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/09753f01</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B004_F020_001_PlazaRamona_Ph-1/full/184,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

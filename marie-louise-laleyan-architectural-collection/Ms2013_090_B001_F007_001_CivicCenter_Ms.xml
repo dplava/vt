@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B001_F007_001_CivicCenter_Ms</dcterms:identifier>
+    <dcterms:title>Preliminary planning documents for Civic Center Residence structural rehabilitation, June 29, 1983 - October 27, 1984 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Memoranda, correspondence, notes, meeting summaries, sketches, architect&apos;s field reports, cost estimates and budget notes (Job ID: CCR83)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1983-1984</dcterms:date>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 1, Folder 7</dcterms:isPartOf>
+    <dcterms:isPartOf>Civic Center Residence Hotel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/02366999</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B001_F007_001_CivicCenter_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

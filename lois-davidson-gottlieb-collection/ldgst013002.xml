@@ -1,0 +1,31 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst013002</dcterms:identifier>
+    <dcterms:title>Gottlieb residence, Riverside, California, 1964. Plot plans, elevations, framing plans, sections, floor plans, foundation plan, electrical plan, and landscape plan (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as plot plans, interior and exterior elevations, roof and soffit framing plans, sections, floor plans, foundation plan, electrical plan, and landscape plan for a Riverside residence for Mr. and Mrs. Robert Gottlieb.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1964</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Electrical plans</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:spatial>Riverside, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms1997-003, Folder 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Mr. and Mrs. Robert Gottlieb Riverside Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/pt897g89</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder6/tiles/ldgst013002-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

@@ -19,6 +19,7 @@
     <dcterms:spatial>Giles, Virginia, United States</dcterms:spatial>
     <dcterms:format>model/x3d</dcterms:format>
     <dcterms:isPartOf>Virginia Polytechnic Institute and State University Insect Collection</dcterms:isPartOf>
+    <dcterms:rights>http://creativecommons.org/publicdomain/zero/1.0/</dcterms:rights>
     <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
     <edm:isShownAt>https://digital.lib.vt.edu/archive/45687850</edm:isShownAt>
     <edm:preview>https://img.cloud.lib.vt.edu/federated/vtec/VTEC000006066/3d/HighRes_VTEC000006066_thumbnail.png</edm:preview>

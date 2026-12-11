@@ -1,0 +1,31 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_EFC_001</dcterms:identifier>
+    <dcterms:title>James C. Edwards, Booker T. Washington Memorial Trade School certificate, 1953</dcterms:title>
+    <dcterms:description>A certificate from the Booker T. Washington Memorial Trade School issued to James C. Edwards on May 30th, 1953.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Edwards, James C.</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>May 30th, 1953</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Roanoke, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>certificate</dcterms:medium>
+    <dcterms:format>image/jpeg</dcterms:format>
+    <dcterms:isPartOf>Edwards Family Collection [1942-1953]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/322d4189</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_EFC/tiles/CIDA_EFC_001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Booker T. Washington Memorial Trade School</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_F005_013_Sutton_Bp</dcterms:identifier>
+    <dcterms:title>Sutton Street Town Urban Improvement Project, Government of the Bahamas, Nassau, Bahamas, November 1983. Plan showing water lines (Ms2013-023)</dcterms:title>
+    <dcterms:description>Architectural drawing showing the water and waste water lines plan for public rental units for the Sutton Street Public Rental Housing Grants Town Urban Improvement Project. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Mechanical drawings (building systems drawings)</dcterms:type>
+    <dcterms:spatial>Nassau, Bahamas</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>24 in. x 36 in.</dcterms:format>
+    <dcterms:format>60.96 cm x 91.44 cm</dcterms:format>
+    <dcterms:format>Scale: 1/8 in. = 1 ft.</dcterms:format>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Folder 5</dcterms:isPartOf>
+    <dcterms:isPartOf>Sutton Street</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/gr54d25p</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Folder5/tiles/Ms2013_023_F005_013_Sutton_Bp-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

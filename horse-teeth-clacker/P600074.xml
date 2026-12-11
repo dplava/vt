@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>P600074</dcterms:identifier>
+    <dcterms:title>Horse teeth clacker P600074</dcterms:title>
+    <dcterms:description>We estimate age by examining the lower incisor teeth, as they are easily visible when the mouth is opened. In this specimen, all the incisors are permanent, indicated by their shape, size and the central groove on their labial surface. The presence of canine teeth and the wear of the teeth indicates the age of five or above years. Observe there are small cups on the central incisors that started to disappear. The cups on the intermediate and corner incisors are present. 
+Based on this information, estimate the age of this specimen.</dcterms:description>
+    <dcterms:contributor>Virginia-Maryland College of Veterinary Medicine</dcterms:contributor>
+    <dcterms:subject>Horses--Aging</dcterms:subject>
+    <dcterms:subject>Horses--Age determination</dcterms:subject>
+    <dcterms:type>Three Dimensional Object</dcterms:type>
+    <dcterms:medium>biospecimens</dcterms:medium>
+    <dcterms:format>model/gltf</dcterms:format>
+    <dcterms:isPartOf>Virginia-Maryland College of Veterinary Medicine</dcterms:isPartOf>
+    <dcterms:isPartOf>Dental Clacker Collection (Equine Dentition Teaching Set)</dcterms:isPartOf>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d394efde</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CVM_DENT/P600074/3D/GLB/P600074_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Ms Pam Arnold (preparator)</dcterms:creator>
+</mdRecord>

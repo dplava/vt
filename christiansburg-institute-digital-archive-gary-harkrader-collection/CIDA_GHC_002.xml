@@ -1,0 +1,32 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>CIDA_GHC_002</dcterms:identifier>
+    <dcterms:title>Two photographs of Gary Harkrader Paintings, 2000</dcterms:title>
+    <dcterms:description>Two photographers of Gary Harkrader paintings, photographs taken c. 2000. The first painting depicts the Christiansburg Institute Campus. The second painting depicts a man working.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Harkrader, Gary</dcterms:contributor>
+    <dcterms:subject>Christiansburg Institute--History</dcterms:subject>
+    <dcterms:subject>African Americans--Education--Virginia--Christiansburg--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--History</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Montgomery County--Biography</dcterms:subject>
+    <dcterms:subject>Montgomery County (Va.)--Biography</dcterms:subject>
+    <dcterms:subject>African Americans--Virginia--Pulaski County--History</dcterms:subject>
+    <dcterms:date>c. 2000</dcterms:date>
+    <dcterms:type>Still Image</dcterms:type>
+    <dcterms:spatial>Montgomery County, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>photographs</dcterms:medium>
+    <dcterms:format>image/jpeg</dcterms:format>
+    <dcterms:isPartOf>Christiansburg Institute Digital Archive</dcterms:isPartOf>
+    <dcterms:isPartOf>Gary Harkrader Collection [c. 1940-2021]</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/b444a839</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/CIDA_GHC/tiles/CIDA_GHC_002-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gary Harkrader</dcterms:creator>
+</mdRecord>

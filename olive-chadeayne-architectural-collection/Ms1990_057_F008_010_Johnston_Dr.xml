@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F008_010_Johnston_Dr</dcterms:identifier>
+    <dcterms:title>Johnston residence, Encinitas, California, 1938. Preliminary sketch and floor plans (Ms1990-057)</dcterms:title>
+    <dcterms:description>Four preliminary sketches of a residence and garage for Mr. and Mrs. Everett Johnston. Sketches include drafts of a floor plan, elevation, site plan, alternate garage and kitchen layout, and additional notes and calculations. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:contributor>Rice, Lilian, 1889-1938</dcterms:contributor>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:spatial>Encinitas, California</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:isPartOf>Ms1990-057, Folder 8</dcterms:isPartOf>
+    <dcterms:isPartOf> Johnston Residence and Garage</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/31677706</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder8/tiles/Ms1990_057_F008_010_Johnston_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

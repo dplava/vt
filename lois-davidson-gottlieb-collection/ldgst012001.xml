@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst012001</dcterms:identifier>
+    <dcterms:title>Stross summer house, Harstine Island, Washington, 1977. Perspective views, floor plans, elevations, sections, roof plan, and details (Ms1997-003)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as perspective views, floor plans, elevations, sections, roof plan, and details for the Stross summer house.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1977</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:type>Perspective views (images)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Harstine Island, Washington</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>16 in. x 24 in.</dcterms:format>
+    <dcterms:format>40.64 cm x 60.96 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1997-003, Folder 5</dcterms:isPartOf>
+    <dcterms:isPartOf>Stross Summer House</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/r476dj8r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/MapCap13/Drawer3/Folder5/tiles/ldgst012001-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,21 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_059_B001_F001_001_Planning_Ms</dcterms:identifier>
+    <dcterms:title>Planning Options: Health Center Facilities Consulting, n.d. Brochure (Ms2013-059)</dcterms:title>
+    <dcterms:description>Brochure and business card promoting the available services offered by Planning Options: Health Center Facilities Consulting, a firm opened by Manevich in 1987 to enhance health care environments through better design.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>n.d.</dcterms:date>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Martha Bil Manevich Architectural Collection, 1963-2012 (Bulk 1963-1965) (Ms2013-059)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/539f0fca</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_059_Manevich/Ms2013_059_Box1/tiles/Ms2013_059_B001_F001_001_Planning_Ms-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Manevich, Martha Bil</dcterms:creator>
+</mdRecord>

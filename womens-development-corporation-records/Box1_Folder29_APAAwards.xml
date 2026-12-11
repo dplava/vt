@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Box1_Folder29_APAAwards</dcterms:identifier>
+    <dcterms:title>American Planning Association (APA) awards, 1980. Documents (Ms2016-012)</dcterms:title>
+    <dcterms:description>Letter notifying Joan Sprague from the Women&apos;s Development Corporation of the award of a grant for the project proposal &quot;Housing with Economic Development.&quot; The documents contain the award letter, press release, listing of awards, and additional letters notifying congressional representatives of the successful proposal and project description.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1980</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Letters</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Women’s Development Corporation Records, 1979-2015 (Ms2016-012)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/c74ef5cc</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2016_012_Womens_Development_Corp/tiles/Box1_Folder29_APAAwards-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>American Planning Association</dcterms:creator>
+</mdRecord>

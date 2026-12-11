@@ -1,0 +1,31 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_023_B001_F007_001_Per_Dr</dcterms:identifier>
+    <dcterms:title>Various student projects, Berlin, Germany, 1960-1962. Photographs (Ms2013-023)</dcterms:title>
+    <dcterms:description>A set of paper and photographic reductions of various student projects by Dorothee S. King. Projects include &quot;Volksshule Detmerode,&quot; &quot;Shuldorf in Jericho,&quot; and &quot;Ferienhotel.&quot; </dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Scale models</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:spatial>Berlin, Germany</dcterms:spatial>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:isPartOf>Ms2013-023</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2013-023, Box 1, Folder 7</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/rz478g5z</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_023_King/Ms2013_023_Box1/Ms2013_023_B1_Folder7/tiles/Ms2013_023_B001_F007_001_Per_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>King, Dorothee Stelzer</dcterms:creator>
+</mdRecord>

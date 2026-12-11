@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2002_004_F003_001_Cooper_Dr</dcterms:identifier>
+    <dcterms:title>Cooper house, Tiburon, California, 1979-1980. Architectural drawings (Ms2002-004)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as floor plans, elevations, sections, framing plans, structural notes, and specifications for the Cooper house.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1979-1980</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:type>Roofs</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:format>18 in. x 24 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 60.96 cm</dcterms:format>
+    <dcterms:isPartOf>A. Jane Duncombe Architectural Collection, 1952-2002 (Ms2013-059)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d3256482</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2002_004_Duncombe/Ms2002_004_Folder3/tiles/Ms2002_004_F003_001_Cooper_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Duncombe, A. Jane</dcterms:creator>
+</mdRecord>

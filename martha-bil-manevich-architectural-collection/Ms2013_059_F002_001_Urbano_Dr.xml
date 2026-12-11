@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_059_F002_001_Urbano_Dr</dcterms:identifier>
+    <dcterms:title>Centro Urbano Las Hueras [Urban Center], Buenos Aires, Argentina, 1964-1965. Presentation drawings (Ms2013-059)</dcterms:title>
+    <dcterms:description>Presentation drawings showing site plans, floor plans, details, perspective views, and sections for the Centro Urbano Las Hueras (Urban Center) project, completed by Manevich while a student at the University of Buenos Aires.</dcterms:description>
+    <dcterms:language>spa</dcterms:language>
+    <dcterms:date>1964-1965</dcterms:date>
+    <dcterms:type>Presentation drawings (proposals)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Perspective views (images)</dcterms:type>
+    <dcterms:medium>Marker pen</dcterms:medium>
+    <dcterms:medium>Colored pencil</dcterms:medium>
+    <dcterms:isPartOf>Martha Bil Manevich Architectural Collection, 1963-2012 (Bulk 1963-1965) (Ms2013-059)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/ad0f0388</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_059_Manevich/Ms2013_059_Folder2/tiles/Ms2013_059_F002_001_Urbano_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Manevich, Martha Bil</dcterms:creator>
+</mdRecord>

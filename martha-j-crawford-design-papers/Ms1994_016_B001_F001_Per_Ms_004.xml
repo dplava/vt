@@ -1,0 +1,23 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_B001_F001_Per_Ms_004</dcterms:identifier>
+    <dcterms:title>The New York Scene—A Novel, n.d. Manuscript (Ms1994-016)</dcterms:title>
+    <dcterms:description>Printed paragraph on the front of a page and an ink sketch on the back.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Box 1, Folder 1</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/vh16br91</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Box1/Ms1994_016_B001_Folder1/tiles/Ms1994_016_B001_F001_Per_Ms_004-1/full/217,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

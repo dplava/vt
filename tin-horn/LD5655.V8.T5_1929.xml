@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>LD5655.V8.T5_1929</dcterms:identifier>
+    <dcterms:title>The Tin Horn, 1929</dcterms:title>
+    <dcterms:description>The second volume of the Tin Horn, the yearbook for and by the female students at Virginia Polytechnic Institute. Early women students at Virginia Polytechnic Institute (VPI) were not allowed to be in &lt;em&gt;The Bugle&lt;/em&gt; yearbook. For several years after they were first admitted, they produced their own yearbook, called&amp;nbsp;&lt;em&gt;The Tin Horn&lt;/em&gt;. Four issues of the &lt;em&gt;The Tin Horn&lt;/em&gt; were published. The 1925 and 1929 issues were produced by hand. Issues in 1930 and 1931 were published by professional printers.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>University Archives</dcterms:subject>
+    <dcterms:date>1929</dcterms:date>
+    <dcterms:type>text</dcterms:type>
+    <dcterms:medium>ink on paper</dcterms:medium>
+    <dcterms:format>Yearbook</dcterms:format>
+    <dcterms:isPartOf>The Tin Horn</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/NoC-US/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/t337j39s</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/LD5655.V8.T5/LD5655.V8.T5_1929/LD5655.V8.T5_1929_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Virginia Polytechnic Institute</dcterms:creator>
+</mdRecord>

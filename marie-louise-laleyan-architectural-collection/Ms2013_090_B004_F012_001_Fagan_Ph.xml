@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B004_F012_001_Fagan_Ph</dcterms:identifier>
+    <dcterms:title>Photographs of Fagan Residence, July 23, 2002 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Seven 4 x 6 in. color photographs of house interior, four 4 x 9.5 in. (panorama) of house exterior and interior (Job ID: TIM90)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>7/23/2002</dcterms:date>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:medium>Photographic print - Color</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 4, Folder 12</dcterms:isPartOf>
+    <dcterms:isPartOf>Fagan Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/850b2022</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B004_F012_001_Fagan_Ph-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

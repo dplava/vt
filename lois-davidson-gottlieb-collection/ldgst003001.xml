@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>ldgst003001</dcterms:identifier>
+    <dcterms:title>Gottlieb house, Riverside, California, 1964. Notes and sketches (Ms1997-003)</dcterms:title>
+    <dcterms:description>Sketches and mathematical calculations for the Gottlieb residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1964</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:spatial>Riverside, California</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:isPartOf>Ms1997-003, Box 4, Folder 4</dcterms:isPartOf>
+    <dcterms:isPartOf>Mr. and Mrs. Robert Gottlieb Riverside Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/sc89z311</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1997_003_Gottlieb/Box4/Folder4/tiles/ldgst003001-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Gottlieb, Lois Davidson, 1926-2018</dcterms:creator>
+</mdRecord>

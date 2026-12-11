@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Box1_Folder38_Womenschool</dcterms:identifier>
+    <dcterms:title>Articles documenting the women&apos;s school program and women architects, 1975. Clippings (Ms2016-012)</dcterms:title>
+    <dcterms:description>Copies of various newspaper articles, including &quot;Women&apos;s school ends successful summer,&quot; &quot;Architecture: Feminist Ferment,&quot; &quot;Women architects: The house that Jill built,&quot; &quot;Women architects: Planners are carpenters for 2 weeks,&quot; and &quot;School provides forum for women.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1975</dcterms:date>
+    <dcterms:type>Clippings</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Women’s Development Corporation Records, 1979-2015 (Ms2016-012)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/3458ab39</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2016_012_Womens_Development_Corp/tiles/Box1_Folder38_Womenschool-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Women&apos;s Development Corporation</dcterms:creator>
+</mdRecord>

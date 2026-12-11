@@ -1,0 +1,27 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_F002_004_Per_Dr</dcterms:identifier>
+    <dcterms:title>Watercolor and graphite sketch of an unidentified building, c. 1925. (Ms1990-057)</dcterms:title>
+    <dcterms:description>Drawing of an unidentified building with columns; work was completed by Chadeayne while a student at the University of California, Berkeley.</dcterms:description>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:spatial>Berkeley, California</dcterms:spatial>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>10.5 in. x 16.25 in.</dcterms:format>
+    <dcterms:format>26.67cm x 41.27 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1990-057, Folder 2</dcterms:isPartOf>
+    <dcterms:isPartOf>Student works</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/dh89s72w</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Folder2/tiles/Ms1990_057_F002_004_Per_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

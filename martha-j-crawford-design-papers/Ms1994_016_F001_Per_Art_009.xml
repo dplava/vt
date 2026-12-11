@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_F001_Per_Art_009</dcterms:identifier>
+    <dcterms:title>Portrait in frame, n.d. Watercolor (Ms1994-026)</dcterms:title>
+    <dcterms:description>Watercolor and pencil sketch of a framed portrait.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Sketches</dcterms:type>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:format>11 in. x 15 in.</dcterms:format>
+    <dcterms:format>27.9 cm x 38.1 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Folder 1</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/x018cp67</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Folder1/tiles/Ms1994_016_F001_Per_Art_009-1/full/187,/0/default.jpg</edm:preview>
+    <dcterms:creator>Crawford, Martha J., 1925-1994</dcterms:creator>
+</mdRecord>

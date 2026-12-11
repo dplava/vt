@@ -1,0 +1,30 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>cbc006003</dcterms:identifier>
+    <dcterms:title>When the Stars Begin to Fall</dcterms:title>
+    <dcterms:description>A sculpture from the &quot;All Over the Place&quot; series of sculptures originally placed in numerous locations around the New River Valley. This sculpture has sat near the Calfee Community and Cultural Center in Pulaski, Virginia and now resides on the &quot;Out There&quot; Sculpture Trail in Floyd, Virginia. The piece was inspired by the spiritual song &quot;My Lord, What a Morning.&quot;</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Sculpture</dcterms:subject>
+    <dcterms:subject>Wood sculpture</dcterms:subject>
+    <dcterms:subject>Art</dcterms:subject>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:type>Three Dimensional Object</dcterms:type>
+    <dcterms:spatial>Floyd, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>locust wood</dcterms:medium>
+    <dcterms:medium>deck screws</dcterms:medium>
+    <dcterms:medium>preservative stain</dcterms:medium>
+    <dcterms:format>model/gltf-binary</dcterms:format>
+    <dcterms:isPartOf>Charlie Brouwer Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Out There Sculpture Trail</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/5b889e0d</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/cbc006/cbc006003/3D/GLB/cbc006003_thumbnail.jpg</edm:preview>
+    <dcterms:creator>Brouwer, Charlie, 1946 -</dcterms:creator>
+</mdRecord>

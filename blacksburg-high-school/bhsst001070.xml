@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>bhsst001070</dcterms:identifier>
+    <dcterms:title>The Blue and Gold, Vol. 2, 1924</dcterms:title>
+    <dcterms:description>Yearbook of Blacksburg High School in 1924.</dcterms:description>
+    <dcterms:description>Missing page number 1-2, blank page between page 2 and 3, missing page 70-end</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Genealogy</dcterms:subject>
+    <dcterms:subject>Virginia</dcterms:subject>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:type>Still image</dcterms:type>
+    <dcterms:spatial>Blacksburg, Montgomery, Virginia, United States</dcterms:spatial>
+    <dcterms:medium>school yearbooks</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Blacksburg High School Yearbooks</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/339388c4</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/BHS/tiles/bhsst001070-1/full/196,/0/default.jpg</edm:preview>
+</mdRecord>

@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2008_089_B002_002_Grover_Dr</dcterms:identifier>
+    <dcterms:title>Assessor&apos;s Map no. 60-30, County of Santa Cruz, California, Pasatiempo, California, July 1954. Map (Ms2008-089)</dcterms:title>
+    <dcterms:description>Assessor&apos;s map with parcel and lot numbers. </dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Maps</dcterms:type>
+    <dcterms:spatial>Pasatiempo, California</dcterms:spatial>
+    <dcterms:medium>Diazotypes (copies)</dcterms:medium>
+    <dcterms:format>11 in. x 17 in.</dcterms:format>
+    <dcterms:format>28 cm x 43.18 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2008-089</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2008-089, Box 2</dcterms:isPartOf>
+    <dcterms:isPartOf>L.C. Grover House</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/ws072095</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2008_089_Alexander/Ms2008_089_Box2/tiles/Ms2008_089_B002_002_Grover_Dr-1/full/250,/0/default.jpg</edm:preview>
+</mdRecord>

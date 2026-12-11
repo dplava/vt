@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1994_016_F003_Per_Art_003</dcterms:identifier>
+    <dcterms:title>[Ink drawing on rice paper], n.d. Drawing (Ms1994-016)</dcterms:title>
+    <dcterms:description>Ink drawing of a Japanese character on rice paper. Stamped with 2 red stamps featuring additional characters. </dcterms:description>
+    <dcterms:type>Travel sketches</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>10.5 in. x 11 in.</dcterms:format>
+    <dcterms:format>26.67 cm x 27.94 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1994-016</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1994-016, Folder 3</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/z896t851</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1994_016_Crawford/Ms1994_016_Folder3/tiles/Ms1994_016_F003_Per_Art_003-1/full/230,/0/default.jpg</edm:preview>
+</mdRecord>

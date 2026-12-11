@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Box2_Folder1_RIMeeting</dcterms:identifier>
+    <dcterms:title>Meeting notes listing attendees, Women&apos;s Development Corporation, Providence, Rhode Island, November 28,1978. Document (Ms2016-012)</dcterms:title>
+    <dcterms:description>A list of attendees at the first Women&apos;s Development Corporation meeting held in Providence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>11/28/1978</dcterms:date>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:isPartOf>Women’s Development Corporation Records, 1979-2015 (Ms2016-012)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/c3b782f2</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2016_012_Womens_Development_Corp/tiles/Box2_Folder1_RIMeeting-1/full/192,/0/default.jpg</edm:preview>
+    <dcterms:creator>Women&apos;s Development Corporation</dcterms:creator>
+</mdRecord>

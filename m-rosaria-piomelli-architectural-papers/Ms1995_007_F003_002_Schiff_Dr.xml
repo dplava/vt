@@ -1,0 +1,22 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995_007_F003_002_Schiff_Dr</dcterms:identifier>
+    <dcterms:title>Schiff residence, Montauk, New York, 1983. Site plan, floor plans, schedules, elevations, sections, framing plans, foundation plans, electrical plan, mechanical plans, and details (Ms1995-007)</dcterms:title>
+    <dcterms:description>Architectural drawings expressed as a site plan; floor plans; finish and door schedules; sections; exterior and interior elevations; foundation plan; framing plans and sections; heating and ventilation system; and an electrical plan for the Schiff residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Architectural drawings (visual works)|Detail drawings (drawings)|Site plans|Foundation plans|Sections (orthographic projections)|Schedules (architectural records)|Elevations (orthographic projections)|Floor plans (orthographic projections)|Framing plans|Mechanical drawings (building systems drawings)|Electrical drawings</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:format>24 in. x 36.5 in.|60.96 cm x 92.71 cm</dcterms:format>
+    <dcterms:isPartOf>M. Rosaria Piomelli Architectural Papers, 1960-1995 (Ms1995-007)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/8af8f429</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1995_007_Piomelli/Ms1995_007_Folder3/tiles/Ms1995_007_F003_002_Schiff_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Piomelli, M. Rosaria</dcterms:creator>
+</mdRecord>

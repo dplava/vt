@@ -1,0 +1,33 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2004_004_F010_010_Howell_Dr</dcterms:identifier>
+    <dcterms:title>Howell residence, Lake Tapps, Washington, July 31, 1963. Plot plan, details, foundation plan, floor plans, framing plans, schedules, elevations, sections, and specifications (Ms2004-004)</dcterms:title>
+    <dcterms:description>Architectural drawings showing plot plan, details, foundation plan, floor plans, framing plans, schedules, elevations, sections, and specifications for the Howell residence.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1963-07-31</dcterms:date>
+    <dcterms:type>Architectural drawings (visual works)</dcterms:type>
+    <dcterms:type>Site plans</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Foundation plans</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Framing plans</dcterms:type>
+    <dcterms:type>Schedules (architectural records)</dcterms:type>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>25 in. x 36 in.|63.5 cm x 91.44 cm</dcterms:format>
+    <dcterms:isPartOf>Ms2004-004</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms2004-004, Folder 10</dcterms:isPartOf>
+    <dcterms:isPartOf>Howell Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/b56e76a4</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2004_004_Hastings/tiles/Ms2004_004_F010_010_Howell_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Hastings, L. Jane</dcterms:creator>
+</mdRecord>

@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_F003_005_Consolata_Dr</dcterms:identifier>
+    <dcterms:title>Consolata Missions Seminary, Buffalo, New York, c. 1958. Conceptual drawing (Ms1992-028)</dcterms:title>
+    <dcterms:description>Sketch of a building exterior showing rough placement of statue and chapel roofline.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Conceptual drawings</dcterms:type>
+    <dcterms:spatial>Buffalo, New York</dcterms:spatial>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>18 in. x 24 in.</dcterms:format>
+    <dcterms:format>45.72 cm x 60.96 cm</dcterms:format>
+    <dcterms:isPartOf>Ms1992-028, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Consolata Fathers Missions Seminary</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/d832rd1r</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Folder3/tiles/Ms1992_028_F003_005_Consolata_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

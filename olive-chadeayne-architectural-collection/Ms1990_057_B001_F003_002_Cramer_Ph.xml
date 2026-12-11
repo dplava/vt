@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1990_057_B001_F003_002_Cramer_Ph</dcterms:identifier>
+    <dcterms:title>Cramer residence, Studio City, California, c. 1945. Photographs and floor plan (Ms1990-057)</dcterms:title>
+    <dcterms:description>Floor plan sketch and three black and white photographs of the interior and exterior of the completed Studio City residence of Dorothy Cramer.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Photographs</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:spatial>Los Angeles, California</dcterms:spatial>
+    <dcterms:medium>Photographic Print - Black and White</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1990-057, Box 1</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1990-057, Box 1, Folder 3</dcterms:isPartOf>
+    <dcterms:isPartOf>Cramer Residence</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/cc70tg1x</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1990_057_Chadeayne/Ms1990_057_Box1/tiles/Ms1990_057_B001_F003_002_Cramer_Ph-1/full/169,/0/default.jpg</edm:preview>
+    <dcterms:creator>Chadeayne, Olive, 1904-2001</dcterms:creator>
+</mdRecord>

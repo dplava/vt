@@ -1,0 +1,24 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2021-048_69_101_001</dcterms:identifier>
+    <dcterms:title>A Speech on digital telephony</dcterms:title>
+    <dcterms:description>Boucher&apos;s speech on digital telephony</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Telecommunication</dcterms:subject>
+    <dcterms:date>undated</dcterms:date>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>ink on paper</dcterms:medium>
+    <dcterms:format>Document</dcterms:format>
+    <dcterms:isPartOf>Rick Boucher Papers</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/e8b8ffac</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/Ms2021-048/tiles/Ms2021-048_69_101_001-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Boucher, Rick</dcterms:creator>
+</mdRecord>

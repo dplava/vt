@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1995-027_Valentine_Scrapbook</dcterms:identifier>
+    <dcterms:title>Herbert E. Valentine Scrapbook</dcterms:title>
+    <dcterms:description>The Herbert E. Valentine Scrapbook is a 50-page scrapbook compiled by Valentine, who served in Company F, 23rd Massachusetts Volunteer Infantry during the American Civil War. Scrapbook comprises a series of newspaper clippings from the Salem [Massachusetts] News , written in 1911-1912 by Valentine, giving details of his regiment&apos;s war activities. It also includes photographs, many taken in New Berne, North Carolina, by Valentine in 1908, during dedication of a monument to members of his regiment. The scrapbook also has Valentine&apos;s 39 ink wash scenes sketched during the war years.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:subject>Civil War</dcterms:subject>
+    <dcterms:subject>Massachusetts.--Militia--People--1860-1870.</dcterms:subject>
+    <dcterms:date>1862-1864</dcterms:date>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:type>Image</dcterms:type>
+    <dcterms:type>Text</dcterms:type>
+    <dcterms:medium>mixed media</dcterms:medium>
+    <dcterms:isPartOf>Herbert E. Valentine Scrapbook</dcterms:isPartOf>
+    <dcterms:rights>https://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/35f91120</edm:isShownAt>
+    <dcterms:creator>Valentine, Herbert E. (Herbert Eugene), 1841-1917</dcterms:creator>
+</mdRecord>

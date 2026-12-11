@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B006_016_CivicCenter_Dr</dcterms:identifier>
+    <dcterms:title>Drawing (4 of 4): Roof tank, chimney bracing, and new sidewalk - plans and sections, Civic Center Residence Hotel structural rehabilitation, February 24, 1984 (Ms2013-090)</dcterms:title>
+    <dcterms:description>First floor plan, roof plan, general notes on parapet work and sidewalk replacement; sheet labeled as S2 (Job ID: CCR-S)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>2/24/1984</dcterms:date>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:medium>Graphite</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 6</dcterms:isPartOf>
+    <dcterms:isPartOf>Civic Center Residence Hotel</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/0dff72eb</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B006_016_CivicCenter_Dr-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

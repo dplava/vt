@@ -1,0 +1,28 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>COST_OGC_67_02_030-b</dcterms:identifier>
+    <dcterms:title>Black suede open toe pumps with lace detail on front.</dcterms:title>
+    <dcterms:description>Black Suede open toed pumps with sling back straps. lace detail on front and 31/2 inch thicker heel.</dcterms:description>
+    <dcterms:description>Function: day wear;nightwear</dcterms:description>
+    <dcterms:description>ICOM type: Women&apos;s Accessories: Shoes</dcterms:description>
+    <dcterms:description>Gender: womenswear</dcterms:description>
+    <dcterms:description>Work Type: shoes</dcterms:description>
+    <dcterms:description>Label: Mademoiselle</dcterms:description>
+    <dcterms:subject>Accessories</dcterms:subject>
+    <dcterms:type>Physical Object</dcterms:type>
+    <dcterms:spatial>United States</dcterms:spatial>
+    <dcterms:medium>shoes</dcterms:medium>
+    <dcterms:format>image/jpg</dcterms:format>
+    <dcterms:isPartOf>Virginia Tech Historic Costume and Textile Collection</dcterms:isPartOf>
+    <dcterms:isPartOf>Oris Glisson Historic Costume and Textile Collection</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/1468fd45</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/federated/COST_OGC/tiles/COST_OGC_67_02_030-b-1/full/250,/0/default.jpg</edm:preview>
+</mdRecord>

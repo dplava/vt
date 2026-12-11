@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms1992_028_B001_F024_001_Pro_Ms</dcterms:identifier>
+    <dcterms:title>&quot;People Space,&quot; and related articles, 1969. Manual and articles (Ms1992-028)</dcterms:title>
+    <dcterms:description>Guide prepared by Melita Rodeck and Mary-Averett Seelye, put out by the American Association of University Women (AAUW) and adapted from one of their earlier publications, &quot;Architecture As Environment.&quot; The folder includes copies of reviews of the publication and a sticker promoting space awareness.</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:type>Articles</dcterms:type>
+    <dcterms:type>Handbooks and manuals</dcterms:type>
+    <dcterms:type>Ephemera</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:isPartOf>Ms1992-028</dcterms:isPartOf>
+    <dcterms:isPartOf>Ms1992-028, Box 1, Folder 24</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/cv74ps17</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms1992_028_Rodeck/Ms1992_028_Box1/Ms1992_028_B1_Folder24/tiles/Ms1992_028_B001_F024_001_Pro_Ms-1/full/198,/0/default.jpg</edm:preview>
+    <dcterms:creator>Rodeck, Melita, 1914-2011</dcterms:creator>
+</mdRecord>

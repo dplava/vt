@@ -1,0 +1,25 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2013_090_B003_F018_001_Southgate_Ms</dcterms:identifier>
+    <dcterms:title>Correspondence with owner early in project, Southland/Southgate Apartment rehabilitation, December 7, 1991 - July 21, 1992 (Ms2013-090)</dcterms:title>
+    <dcterms:description>Correspondence, memoranda, directory, postcards regarding acquisition of property by Eden Housing, Inc. for low-income housing rehabilitation and pre-construction phase of project, documents from California Housing Finance Agency (CHFA) (Job ID: SSG91)</dcterms:description>
+    <dcterms:language>eng</dcterms:language>
+    <dcterms:date>1991-1992</dcterms:date>
+    <dcterms:type>Correspondence</dcterms:type>
+    <dcterms:type>Documents</dcterms:type>
+    <dcterms:medium>Printed ink</dcterms:medium>
+    <dcterms:format>image/tiff</dcterms:format>
+    <dcterms:isPartOf>Ms2013-090, Box 3, Folder 18</dcterms:isPartOf>
+    <dcterms:isPartOf>Southland/Southgate Apartments</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/67127baa</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2013_090_Laleyan/tiles/Ms2013_090_B003_F018_001_Southgate_Ms-1/full/250,/0/default.jpg</edm:preview>
+    <dcterms:creator>Laleyan, Marie-Louise, 1935-2014</dcterms:creator>
+</mdRecord>

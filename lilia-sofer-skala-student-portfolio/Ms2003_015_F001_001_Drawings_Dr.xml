@@ -1,0 +1,26 @@
+<mdRecord xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:edm="http://www.europeana.eu/schemas/edm/"
+    xmlns="http://dplava.lib.virginia.edu"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://dplava.lib.virginia.edu dplava.xsd">
+
+    <dcterms:identifier>Ms2003_015_F001_001_Drawings_Dr</dcterms:identifier>
+    <dcterms:title>Construction drawings for various projects, 1915-1917. Drawings (Ms2003-015)</dcterms:title>
+    <dcterms:description>Construction drawings showing elevations; floor plans; sections; and details of columns, tiles, framing, and other fixtures from various unidentified projects, likely completed during Skala&apos;s time as an architecture student at the University of Dresden.</dcterms:description>
+    <dcterms:language>ger (B)deu (T)</dcterms:language>
+    <dcterms:date>1915-1917</dcterms:date>
+    <dcterms:type>Elevations (orthographic projections)</dcterms:type>
+    <dcterms:type>Detail drawings (drawings)</dcterms:type>
+    <dcterms:type>Sections (orthographic projections)</dcterms:type>
+    <dcterms:type>Floor plans (orthographic projections)</dcterms:type>
+    <dcterms:medium>Ink</dcterms:medium>
+    <dcterms:medium>Watercolors</dcterms:medium>
+    <dcterms:isPartOf>Lilia Sofer Skala Student Portfolio, 1915-1920, 2003, n.d. (Ms2003-015)</dcterms:isPartOf>
+    <dcterms:rights>http://rightsstatements.org/vocab/InC-EDU/1.0/</dcterms:rights>
+    <dcterms:provenance>Virginia Polytechnic Institute and State University. University Libraries</dcterms:provenance>
+    <edm:isShownAt>https://digital.lib.vt.edu/archive/97a8a15d</edm:isShownAt>
+    <edm:preview>https://img.cloud.lib.vt.edu/iawa/Ms2003_015_Skala/Ms2003_015_Folder1/tiles/Ms2003_015_F001_001_Drawings_Dr-1/full/193,/0/default.jpg</edm:preview>
+    <dcterms:creator>Skala, Lilia Sofer, 1896-1994</dcterms:creator>
+</mdRecord>
